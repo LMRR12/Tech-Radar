@@ -1,64 +1,14 @@
 {
-  "generated_at": "2026-12-18T00:37:29.489961+00:00",
+  "generated_at": "2026-12-18T09:39:44.739660+00:00",
   "items": [
     {
-      "title": "gofiber / fiber",
-      "url": "https://github.com/gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
+      "title": "obra / superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
       "source": "GitHub Trending",
       "category": "Open Source",
       "kind": "repository",
-      "date": "2026-12-18T00:37:27.432429+00:00",
-      "score": 55
-    },
-    {
-      "title": "aquasecurity / trivy",
-      "url": "https://github.com/aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "source": "GitHub Trending",
-      "category": "Software",
-      "kind": "repository",
-      "date": "2026-12-18T00:37:27.432410+00:00",
-      "score": 58
-    },
-    {
-      "title": "vllm-project / vllm-ascend",
-      "url": "https://github.com/vllm-project/vllm-ascend",
-      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "source": "GitHub Trending",
-      "category": "AI",
-      "kind": "repository",
-      "date": "2026-12-18T00:37:27.432393+00:00",
-      "score": 58
-    },
-    {
-      "title": "jamwithai / production-agentic-rag-course",
-      "url": "https://github.com/jamwithai/production-agentic-rag-course",
-      "description": "",
-      "source": "GitHub Trending",
-      "category": "AI",
-      "kind": "repository",
-      "date": "2026-12-18T00:37:27.432375+00:00",
-      "score": 61
-    },
-    {
-      "title": "horizon-rust / horizon",
-      "url": "https://github.com/horizon-rust/horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "source": "GitHub Trending",
-      "category": "Open Source",
-      "kind": "repository",
-      "date": "2026-12-18T00:37:27.432359+00:00",
-      "score": 55
-    },
-    {
-      "title": "Zaneris / passenger",
-      "url": "https://github.com/Zaneris/passenger",
-      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "source": "GitHub Trending",
-      "category": "Open Source",
-      "kind": "repository",
-      "date": "2026-12-18T00:37:27.432344+00:00",
+      "date": "2026-12-18T09:39:43.009385+00:00",
       "score": 55
     },
     {
@@ -68,37 +18,47 @@
       "source": "GitHub Trending",
       "category": "Software",
       "kind": "repository",
-      "date": "2026-12-18T00:37:27.432321+00:00",
+      "date": "2026-12-18T09:39:43.009362+00:00",
       "score": 58
     },
     {
-      "title": "mattpocock / skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "title": "Zaneris / passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
       "source": "GitHub Trending",
       "category": "Open Source",
       "kind": "repository",
-      "date": "2026-12-18T00:37:27.432305+00:00",
+      "date": "2026-12-18T09:39:43.009340+00:00",
       "score": 55
     },
     {
-      "title": "shanraisshan / claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "title": "aquasecurity / trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "source": "GitHub Trending",
-      "category": "AI",
+      "category": "Software",
       "kind": "repository",
-      "date": "2026-12-18T00:37:27.432288+00:00",
+      "date": "2026-12-18T09:39:43.009307+00:00",
       "score": 58
     },
     {
-      "title": "heygen-com / hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "title": "commaai / openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "source": "GitHub Trending",
+      "category": "AI",
+      "kind": "repository",
+      "date": "2026-12-18T09:39:43.009281+00:00",
+      "score": 58
+    },
+    {
+      "title": "gofiber / fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
       "source": "GitHub Trending",
       "category": "Open Source",
       "kind": "repository",
-      "date": "2026-12-18T00:37:27.432269+00:00",
+      "date": "2026-12-18T09:39:43.009254+00:00",
       "score": 55
     },
     {
@@ -108,7 +68,37 @@
       "source": "GitHub Trending",
       "category": "Open Source",
       "kind": "repository",
-      "date": "2026-12-18T00:37:27.432244+00:00",
+      "date": "2026-12-18T09:39:43.009223+00:00",
+      "score": 55
+    },
+    {
+      "title": "google-gemini / gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "source": "GitHub Trending",
+      "category": "Industry",
+      "kind": "repository",
+      "date": "2026-12-18T09:39:43.009200+00:00",
+      "score": 58
+    },
+    {
+      "title": "shanraisshan / claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "source": "GitHub Trending",
+      "category": "AI",
+      "kind": "repository",
+      "date": "2026-12-18T09:39:43.009175+00:00",
+      "score": 58
+    },
+    {
+      "title": "mattpocock / skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "source": "GitHub Trending",
+      "category": "Open Source",
+      "kind": "repository",
+      "date": "2026-12-18T09:39:43.009146+00:00",
       "score": 55
     },
     {
@@ -118,28 +108,348 @@
       "source": "GitHub Trending",
       "category": "AI",
       "kind": "repository",
-      "date": "2026-12-18T00:37:27.432202+00:00",
+      "date": "2026-12-18T09:39:43.009099+00:00",
       "score": 58
     },
     {
-      "title": "Show HN: A better open-source alternative of Readwise",
-      "url": "https://heycurio.app",
-      "description": "Article URL: https://heycurio.app Comments URL: https://news.ycombinator.com/item?id=50944265 Points: 2 # Comments: 0",
+      "title": "Show HN: WiseTom, a personal tutor that helps you learn and remember anything",
+      "url": "https://wisetom.com/practice/",
+      "description": "Hi HN, I'm Tim, and I've been building WiseTom over this year. While the world races to make machines smarter, I've been thinking a lot about how we can make people more capable. Ask anything today and something will give you an answer in seconds. But an answer you read isn't som",
       "source": "Hacker News / Show",
       "category": "Open Source",
       "kind": "article",
-      "date": "2026-12-17T23:00:54+00:00",
+      "date": "2026-12-18T09:22:35+00:00",
       "score": 45
     },
     {
-      "title": "Show HN: RemitLocal – Browser-local X12 EDI 835/837 to Excel and EFT reconciler",
-      "url": "https://remitlocal.com/",
-      "description": "Article URL: https://remitlocal.com/ Comments URL: https://news.ycombinator.com/item?id=50944218 Points: 2 # Comments: 0",
+      "title": "Show HN: AI Tank Arena – Free Online Tank Game vs. AI Bots",
+      "url": "https://aitankarena.com/",
+      "description": "Article URL: https://aitankarena.com/ Comments URL: https://news.ycombinator.com/item?id=50948772 Points: 1 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "AI",
+      "kind": "article",
+      "date": "2026-12-18T09:00:23+00:00",
+      "score": 48
+    },
+    {
+      "title": "Show HN: CodeSculpt – 3D modelling for AI agents in 4.6 MB instead of Blender",
+      "url": "https://github.com/AmChuri/codesculpt",
+      "description": "Article URL: https://github.com/AmChuri/codesculpt Comments URL: https://news.ycombinator.com/item?id=50948762 Points: 1 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "AI",
+      "kind": "article",
+      "date": "2026-12-18T08:59:11+00:00",
+      "score": 54
+    },
+    {
+      "title": "Show HN: GLSL-transitions – Copy-paste WebGL and GLSL transition gallery",
+      "url": "https://5um-4n.github.io/glsl-transitions/",
+      "description": "Article URL: https://5um-4n.github.io/glsl-transitions/ Comments URL: https://news.ycombinator.com/item?id=50948681 Points: 1 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-18T08:48:36+00:00",
+      "score": 45
+    },
+    {
+      "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+      "url": "https://www.fredrin.com",
+      "description": "Article URL: https://www.fredrin.com Comments URL: https://news.ycombinator.com/item?id=50948678 Points: 5 # Comments: 2",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-18T08:48:20+00:00",
+      "score": 58
+    },
+    {
+      "title": "Show HN: VibeHardware – Create a hardware in AR in realtime using voice",
+      "url": "https://vibehardware.dev",
+      "description": "Hi HN I have created a macOS and iPhone app that allows you to use your voice to create hardware that can actually interact using Codex. You can vibe hardware, refine it, and finally send it to your phone to view it in 3D. The 3D model created by the app is split into parts so it",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-18T08:37:22+00:00",
+      "score": 45
+    },
+    {
+      "title": "Show HN: Ashes and Odds, a deckbuilder roguelike with Morrowind flavour",
+      "url": "https://xkqr.org/ashes-and-odds/",
+      "description": "Article URL: https://xkqr.org/ashes-and-odds/ Comments URL: https://news.ycombinator.com/item?id=50948585 Points: 1 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-18T08:36:12+00:00",
+      "score": 45
+    },
+    {
+      "title": "Show HN: Showcase video of orchestration layer of RMA",
+      "url": "https://twitter.com/morewebsoft/status/2133644740075962393",
+      "description": "Article URL: https://twitter.com/morewebsoft/status/2133644740075962393 Comments URL: https://news.ycombinator.com/item?id=50948514 Points: 1 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-18T08:26:58+00:00",
+      "score": 45
+    },
+    {
+      "title": "Show HN: Local AI assistant blueprint – build one on your own PC",
+      "url": "https://github.com/prokurorus/local-ai-assistant-blueprint",
+      "description": "Article URL: https://github.com/prokurorus/local-ai-assistant-blueprint Comments URL: https://news.ycombinator.com/item?id=50948491 Points: 2 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "AI",
+      "kind": "article",
+      "date": "2026-12-18T08:24:00+00:00",
+      "score": 48
+    },
+    {
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "url": "https://arxiv.org/abs/2612.28743",
+      "description": "Article URL: https://arxiv.org/abs/2612.28743 Comments URL: https://news.ycombinator.com/item?id=50948271 Points: 22 # Comments: 8",
+      "source": "Hacker News",
+      "category": "AI",
+      "kind": "article",
+      "date": "2026-12-18T07:55:04+00:00",
+      "score": 58
+    },
+    {
+      "title": "Show HN: I have made a Mac app to manage and sync Homebrew across many Macs",
+      "url": "https://casklane.app/demo",
+      "description": "Article URL: https://casklane.app/demo Comments URL: https://news.ycombinator.com/item?id=50948132 Points: 1 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-18T07:37:18+00:00",
+      "score": 45
+    },
+    {
+      "title": "Show HN: Luna, a local open-source alternative to OpusClip with FFmpeg",
+      "url": "https://github.com/miqdadbadjuber/luna",
+      "description": "Article URL: https://github.com/miqdadbadjuber/luna Comments URL: https://news.ycombinator.com/item?id=50948060 Points: 2 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-18T07:25:14+00:00",
+      "score": 45
+    },
+    {
+      "title": "Show HN: Zone2Pad adjusts walking pad speed for zone 2, runs in browser",
+      "url": "https://github.com/lukstei/zone2pad",
+      "description": "Article URL: https://github.com/lukstei/zone2pad Comments URL: https://news.ycombinator.com/item?id=50948056 Points: 1 # Comments: 0",
       "source": "Hacker News / Show",
       "category": "Software",
       "kind": "article",
-      "date": "2026-12-17T22:56:58+00:00",
+      "date": "2026-12-18T07:25:00+00:00",
       "score": 48
+    },
+    {
+      "title": "Show HN: Neon Brass – an open-source RTS where LLMs play through tool calls",
+      "url": "https://github.com/statechangelabs/neon-brass",
+      "description": "Article URL: https://github.com/statechangelabs/neon-brass Comments URL: https://news.ycombinator.com/item?id=50948047 Points: 1 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "AI",
+      "kind": "article",
+      "date": "2026-12-18T07:23:57+00:00",
+      "score": 48
+    },
+    {
+      "title": "Pgvector in Production: What Nobody Tells You",
+      "url": "https://xahidex.com/blog/pgvector-in-production",
+      "description": "Article URL: https://xahidex.com/blog/pgvector-in-production Comments URL: https://news.ycombinator.com/item?id=50947972 Points: 12 # Comments: 3",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-18T07:13:02+00:00",
+      "score": 55
+    },
+    {
+      "title": "Show HN: While We Were Scrolling – what you loose due to doomscrolling",
+      "url": "https://getwhoa.app/scrolling",
+      "description": "I've built an interactive story to fucking show myself what I am loosing because of mindless scrolling. Now you can also feel the pain! Comments URL: https://news.ycombinator.com/item?id=50947888 Points: 1 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-18T07:00:30+00:00",
+      "score": 45
+    },
+    {
+      "title": "Show HN: I crawled 999 EU government sites to count ODF vs. Word documents",
+      "url": "https://github.com/inoion/Opendocs-Europe-Index",
+      "description": "Article URL: https://github.com/inoion/Opendocs-Europe-Index Comments URL: https://news.ycombinator.com/item?id=50947879 Points: 4 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-18T06:59:21+00:00",
+      "score": 45
+    },
+    {
+      "title": "Show HN: Magic of Spell-Word \"Meta-Information\" (Natural Abstraction)",
+      "url": "https://real-egor.wtf/meta-information.html",
+      "description": "I found a spell-word and I'm sure that it's one of the most foundational Natural Abstractions. my claim: we all, all around the world, still don't understand full meaning of the words we use. What do you think, guys, those of you who read this article? How can we use it in the AI",
+      "source": "Hacker News / Show",
+      "category": "Industry",
+      "kind": "article",
+      "date": "2026-12-18T06:55:01+00:00",
+      "score": 48
+    },
+    {
+      "title": "Show HN: I created an automated AI builder that updates itself",
+      "url": "https://forge-independent.netly.workers.dev/",
+      "description": "Please share feedback you'd like to see. Happy to share code with you in exchange for advice and best practices. Thank you for checking it out. Comments URL: https://news.ycombinator.com/item?id=50947774 Points: 1 # Comments: 1",
+      "source": "Hacker News / Show",
+      "category": "AI",
+      "kind": "article",
+      "date": "2026-12-18T06:42:17+00:00",
+      "score": 48
+    },
+    {
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "description": "Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 193 # Comments: 49",
+      "source": "Hacker News",
+      "category": "Hardware",
+      "kind": "article",
+      "date": "2026-12-18T05:40:48+00:00",
+      "score": 58
+    },
+    {
+      "title": "Show HN: My Wealth – Multi-Currency Net Worth and Portfolio Tracker",
+      "url": "https://ipulseai.com/my-wealth",
+      "description": "Article URL: https://ipulseai.com/my-wealth Comments URL: https://news.ycombinator.com/item?id=50947394 Points: 1 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-18T05:36:15+00:00",
+      "score": 45
+    },
+    {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "description": "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 96 # Comments: 45",
+      "source": "Hacker News",
+      "category": "AI",
+      "kind": "article",
+      "date": "2026-12-18T05:30:04+00:00",
+      "score": 58
+    },
+    {
+      "title": "Show HN: A zero-allocation reverse proxy and load balancer in Zig",
+      "url": "https://zoxy.io/",
+      "description": "Article URL: https://zoxy.io/ Comments URL: https://news.ycombinator.com/item?id=50947304 Points: 1 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-18T05:20:22+00:00",
+      "score": 45
+    },
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "description": "",
+      "source": "Hugging Face",
+      "category": "Industry",
+      "kind": "article",
+      "date": "2026-12-18T05:00:13+00:00",
+      "score": 61
+    },
+    {
+      "title": "The Hacker News community in your city",
+      "url": "https://meet.hn",
+      "description": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 338 # Comments: 90",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-18T04:55:30+00:00",
+      "score": 55
+    },
+    {
+      "title": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
+      "url": "https://sqlite.org/forum/forumpost/3609795cdc8d",
+      "description": "As the maintainer of sqlite.org/wasm and its related code, it brings me great pleasure to have reached a 4.5-year-old milestone in the project: The project's canonical JS/WASM build no longer requires Emscripten. It can build with any clang capable of generating WASM (including t",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-18T04:48:50+00:00",
+      "score": 45
+    },
+    {
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "url": "https://www.gr.inc/releases/relic",
+      "description": "Article URL: https://www.gr.inc/releases/relic Comments URL: https://news.ycombinator.com/item?id=50946994 Points: 51 # Comments: 22",
+      "source": "Hacker News",
+      "category": "AI",
+      "kind": "article",
+      "date": "2026-12-18T04:32:10+00:00",
+      "score": 71
+    },
+    {
+      "title": "My first hardware project in Shenzhen",
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "description": "Article URL: https://livingmechanisms.com/blog/piaf-in-shenzhen/ Comments URL: https://news.ycombinator.com/item?id=50946561 Points: 70 # Comments: 16",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-18T03:26:32+00:00",
+      "score": 55
+    },
+    {
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "description": "Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 87 # Comments: 22",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-18T02:53:49+00:00",
+      "score": 58
+    },
+    {
+      "title": "GCC, Clang and Rust string sorting is quadratically slow",
+      "url": "https://github.com/tczajka/slow-sort",
+      "description": "Article URL: https://github.com/tczajka/slow-sort Comments URL: https://news.ycombinator.com/item?id=50946046 Points: 59 # Comments: 24",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-18T02:14:33+00:00",
+      "score": 55
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "kind": "article",
+      "date": "2026-12-18T01:32:25+00:00",
+      "score": 61
+    },
+    {
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "description": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "source": "TechCrunch",
+      "category": "Industry",
+      "kind": "article",
+      "date": "2026-12-18T01:02:00+00:00",
+      "score": 45
+    },
+    {
+      "title": "Mathocalypse Tracker",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "description": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 149 # Comments: 108",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-18T00:33:39+00:00",
+      "score": 55
+    },
+    {
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "url": "https://www.pi.website/blog/pi1",
+      "description": "Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 108 # Comments: 36",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-18T00:32:18+00:00",
+      "score": 55
     },
     {
       "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
@@ -152,134 +462,14 @@
       "score": 48
     },
     {
-      "title": "Show HN: Wiki-Geoparquet",
-      "url": "https://shane98c.github.io/wiki-geoparquet/",
-      "description": "geolocated english wikipedia articles in geoparquet and pmtiles https://github.com/Shane98c/wiki-geoparquet Made this to help power the POI in my app Flyover Country (it tells you about what you're flying over), but figured it could be useful for a lot more than that! Comments UR",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-17T22:54:40+00:00",
-      "score": 45
-    },
-    {
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "description": "",
-      "source": "Hugging Face",
-      "category": "AI",
-      "kind": "article",
-      "date": "2026-12-17T22:51:03+00:00",
-      "score": 67
-    },
-    {
-      "title": "Show HN: OrnitoRank – Deterministic GEO/SEO CI gate and 10,344-domain study",
-      "url": "https://github.com/emirflux/ornitorank",
-      "description": "Article URL: https://github.com/emirflux/ornitorank Comments URL: https://news.ycombinator.com/item?id=50944101 Points: 2 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "Research",
-      "kind": "article",
-      "date": "2026-12-17T22:47:30+00:00",
-      "score": 51
-    },
-    {
-      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-      "url": "https://github.com/FedNazar/KittenRed",
-      "description": "Article URL: https://github.com/FedNazar/KittenRed Comments URL: https://news.ycombinator.com/item?id=50944081 Points: 26 # Comments: 5",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-17T22:46:15+00:00",
-      "score": 55
-    },
-    {
       "title": "Pangram Bounty Claimed",
       "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-      "description": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 129 # Comments: 65",
+      "description": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 212 # Comments: 157",
       "source": "Hacker News",
       "category": "AI",
       "kind": "article",
       "date": "2026-12-17T22:46:08+00:00",
       "score": 58
-    },
-    {
-      "title": "Show HN: Dotplane, SQL editor with built-in data analysis",
-      "url": "https://dotplane.ai/app",
-      "description": "Article URL: https://dotplane.ai/app Comments URL: https://news.ycombinator.com/item?id=50944071 Points: 6 # Comments: 1",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-17T22:45:21+00:00",
-      "score": 45
-    },
-    {
-      "title": "Show HN: StayInTab – Browser-sandboxed dev and ISO 20022 tools in Rust/WASM",
-      "url": "https://stayintab.com/",
-      "description": "Article URL: https://stayintab.com/ Comments URL: https://news.ycombinator.com/item?id=50944065 Points: 1 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-17T22:44:50+00:00",
-      "score": 48
-    },
-    {
-      "title": "Show HN: Unblender – Full Blender 4.3 running locally in a browser tab",
-      "url": "https://unblender.unoci.dev/",
-      "description": "Article URL: https://unblender.unoci.dev/ Comments URL: https://news.ycombinator.com/item?id=50944064 Points: 1 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-17T22:44:32+00:00",
-      "score": 48
-    },
-    {
-      "title": "Show HN: Sofatofu, a CRM not designed for humans",
-      "url": "https://sofatofu.com/",
-      "description": "Late August this year my partner and I started wondering whether a tool designed for agents would be fundamentally different than the same tool designed for humans. We don't have an answer yet, but we started building one, a CRM, to find out. So far we've learned that there are f",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-17T22:36:51+00:00",
-      "score": 45
-    },
-    {
-      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "url": "https://lukstei.com/dsh-plugins/",
-      "description": "Article URL: https://lukstei.com/dsh-plugins/ Comments URL: https://news.ycombinator.com/item?id=50943885 Points: 22 # Comments: 1",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-17T22:30:17+00:00",
-      "score": 55
-    },
-    {
-      "title": "Show HN: A free starter kit for getting real use from AI at work (no coding)",
-      "url": "https://aiautomationforbeginners.com",
-      "description": "Article URL: https://aiautomationforbeginners.com Comments URL: https://news.ycombinator.com/item?id=50943866 Points: 1 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "AI",
-      "kind": "article",
-      "date": "2026-12-17T22:29:19+00:00",
-      "score": 48
-    },
-    {
-      "title": "Show HN: Remote MCP server for US stock data (SEC insiders, filings, screener)",
-      "url": "https://raspberrytrades.com/ai",
-      "description": "Article URL: https://raspberrytrades.com/ai Comments URL: https://news.ycombinator.com/item?id=50943820 Points: 1 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-17T22:25:24+00:00",
-      "score": 45
-    },
-    {
-      "title": "Show HN: SQL Query Builder in C# with AOT + LINQ Expression support",
-      "url": "https://sql-builder.hesamian.com/",
-      "description": "I wrote this C# Query builder that works well with Dapper.AOT. It supports MySQL, Postgres, and SQLite Dialect. It had a simple query optimizer as well. Please check it out. Thank you so much. https://github.com/amir734jj/sql-query-builder-aot Comments URL: https://news.ycombinat",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-17T22:21:41+00:00",
-      "score": 45
     },
     {
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -289,76 +479,6 @@
       "category": "Industry",
       "kind": "article",
       "date": "2026-12-17T22:16:36+00:00",
-      "score": 45
-    },
-    {
-      "title": "Show HN: Fanzen, fan control for Apple Silicon Macs with rules and MCP",
-      "url": "https://fanzen.app/",
-      "description": "Article URL: https://fanzen.app/ Comments URL: https://news.ycombinator.com/item?id=50943630 Points: 1 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "Industry",
-      "kind": "article",
-      "date": "2026-12-17T22:12:53+00:00",
-      "score": 51
-    },
-    {
-      "title": "Show HN: Most people on Earth are below you (iOS app)",
-      "url": "https://apps.apple.com/us/app/earth-below-see-through-globe/id6842618665",
-      "description": "Article URL: https://apps.apple.com/us/app/earth-below-see-through-globe/id6842618665 Comments URL: https://news.ycombinator.com/item?id=50943484 Points: 1 # Comments: 1",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-17T22:04:04+00:00",
-      "score": 45
-    },
-    {
-      "title": "Show HN: LinkedIn job postings from November 2026, with stats for 41 countries",
-      "url": "https://github.com/ffucucuoglu/linkedin-jobs-dataset",
-      "description": "Article URL: https://github.com/ffucucuoglu/linkedin-jobs-dataset Comments URL: https://news.ycombinator.com/item?id=50943473 Points: 1 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-17T22:03:10+00:00",
-      "score": 45
-    },
-    {
-      "title": "Show HN: I made a daily game where the answer is alphabetically between 2 words",
-      "url": "https://wordgap.app/",
-      "description": "Initially, I made this game for myself. The rules are so simple I assumed it would already exist but I couldn't find a game like this where you have some starting bounds, any word length, and the alphabet on screen. After a while I shared it with coworkers and comparing daily res",
-      "source": "Hacker News / Show",
-      "category": "AI",
-      "kind": "article",
-      "date": "2026-12-17T21:41:27+00:00",
-      "score": 48
-    },
-    {
-      "title": "Show HN: Chat Recap",
-      "url": "https://mychatrecap.com/v3",
-      "description": "Article URL: https://mychatrecap.com/v3 Comments URL: https://news.ycombinator.com/item?id=50943049 Points: 1 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-17T21:30:08+00:00",
-      "score": 45
-    },
-    {
-      "title": "Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration",
-      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050",
-      "description": "Article URL: https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050 Comments URL: https://news.ycombinator.com/item?id=50942882 Points: 19 # Comments: 3",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-17T21:19:51+00:00",
-      "score": 55
-    },
-    {
-      "title": "Show HN: Crastinate Pro – a to-do app made to help procrastinate more",
-      "url": "https://github.com/Jack-Aaron/crastinate-pro",
-      "description": "Article URL: https://github.com/Jack-Aaron/crastinate-pro Comments URL: https://news.ycombinator.com/item?id=50942740 Points: 3 # Comments: 5",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-17T21:09:04+00:00",
       "score": 45
     },
     {
@@ -382,16 +502,6 @@
       "score": 48
     },
     {
-      "title": "Show HN: Remember Draw Something? I loved it, so I brought it back",
-      "url": "https://ratmal.app",
-      "description": "Hey HN, remember Draw Something? Back in 2012 half of my friends were playing it. And I just LOVED how simple and addictive it was. Right now everybody is building these fat 3D games with AI. I wanted the opposite: something super simple that I can play with my friends on the go ",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-17T20:56:53+00:00",
-      "score": 45
-    },
-    {
       "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
       "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
       "description": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
@@ -404,7 +514,7 @@
     {
       "title": "Keycloak authentication bypass/account takeover vulnerability",
       "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "description": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 241 # Comments: 54",
+      "description": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 371 # Comments: 108",
       "source": "Hacker News",
       "category": "Software",
       "kind": "article",
@@ -414,7 +524,7 @@
     {
       "title": "Magnolia, a free post-quantum CA operated in Europe",
       "url": "https://blog.magnolia-ca.eu/hello/",
-      "description": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 116 # Comments: 11",
+      "description": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 326 # Comments: 44",
       "source": "Hacker News",
       "category": "Software",
       "kind": "article",
@@ -454,7 +564,7 @@
     {
       "title": "Mojo v1.3.0",
       "url": "https://mojolang.org/releases/v1.3.0/",
-      "description": "Article URL: https://mojolang.org/releases/v1.3.0/ Comments URL: https://news.ycombinator.com/item?id=50940786 Points: 95 # Comments: 31",
+      "description": "Article URL: https://mojolang.org/releases/v1.3.0/ Comments URL: https://news.ycombinator.com/item?id=50940786 Points: 147 # Comments: 53",
       "source": "Hacker News",
       "category": "Software",
       "kind": "article",
@@ -474,7 +584,7 @@
     {
       "title": "Mistral 5 Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5/",
-      "description": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 878 # Comments: 238",
+      "description": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1348 # Comments: 338",
       "source": "Hacker News",
       "category": "Software",
       "kind": "article",
@@ -534,7 +644,7 @@
     {
       "title": "1Password autofill leaked name, email and partial card numbers",
       "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "description": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 287 # Comments: 144",
+      "description": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 469 # Comments: 228",
       "source": "Hacker News",
       "category": "AI",
       "kind": "article",
@@ -562,19 +672,9 @@
       "score": 48
     },
     {
-      "title": "Go 1.28 Release Candidate is released",
-      "url": "https://go.dev/doc/go1.28",
-      "description": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 163 # Comments: 69",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-17T17:08:18+00:00",
-      "score": 65
-    },
-    {
       "title": "Claude Conjectures",
       "url": "https://www.anthropic.com/conjectures",
-      "description": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 450 # Comments: 262",
+      "description": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 588 # Comments: 349",
       "source": "Hacker News",
       "category": "Software",
       "kind": "article",
@@ -592,7 +692,7 @@
       "score": 45
     },
     {
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
       "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
       "description": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
       "source": "TechCrunch",
@@ -622,514 +722,14 @@
       "score": 45
     },
     {
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "description": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "kind": "article",
-      "date": "2026-12-17T15:21:16+00:00",
-      "score": 48
-    },
-    {
-      "title": "USB Lidar",
-      "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-      "description": "Article URL: https://github.com/RemiFM/USB-LiDAR-VL53L9 Comments URL: https://news.ycombinator.com/item?id=50937027 Points: 179 # Comments: 50",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-17T15:17:25+00:00",
-      "score": 55
-    },
-    {
-      "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
-      "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
-      "description": "Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to \"excessive and compulsive use of its service,\" the commission said in its announcement on Thursday.",
-      "source": "TechCrunch",
-      "category": "Industry",
-      "kind": "article",
-      "date": "2026-12-17T15:14:50+00:00",
-      "score": 45
-    },
-    {
       "title": "Goodbye Electron: Native desktop and web on Rune",
       "url": "https://opencode.ai/changelog/v2.6.0",
-      "description": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 783 # Comments: 449",
+      "description": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 923 # Comments: 541",
       "source": "Hacker News",
       "category": "Software",
       "kind": "article",
       "date": "2026-12-17T15:01:06+00:00",
       "score": 55
-    },
-    {
-      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-      "url": "https://openii.gs/",
-      "description": "This is something that only 3 or 4 companies did before, because the 8-bit Apple II ROM is expected to handle entry at over 250 addresses, many of which aren't documented or even intended to be used as ROM entry points. The general estimation is that you'd need about a million 19",
-      "source": "Hacker News",
-      "category": "Industry",
-      "kind": "article",
-      "date": "2026-12-17T14:31:16+00:00",
-      "score": 58
-    },
-    {
-      "title": "Bill C-22's passage is a generational mistake",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "description": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinato",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-17T14:24:52+00:00",
-      "score": 55
-    },
-    {
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "url": "https://news.ycombinator.com/item?id=50936177",
-      "description": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery ",
-      "source": "Hacker News",
-      "category": "Industry",
-      "kind": "article",
-      "date": "2026-12-17T14:24:41+00:00",
-      "score": 61
-    },
-    {
-      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-      "description": "Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 220 # Comments: 88",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-17T14:22:02+00:00",
-      "score": 58
-    },
-    {
-      "title": "BX3D Engine for NES",
-      "url": "https://www.bxfoundry.com/bx3d/",
-      "description": "https://x.com/benjedwards/status/2133306912720486587 Comments URL: https://news.ycombinator.com/item?id=50935913 Points: 88 # Comments: 15",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-17T14:05:39+00:00",
-      "score": 55
-    },
-    {
-      "title": "UK House of Lords to be replaced with elected Senate",
-      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-      "description": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 238 # Comments: 249",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-17T12:12:01+00:00",
-      "score": 55
-    },
-    {
-      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "description": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atl",
-      "source": "Hacker News",
-      "category": "AI",
-      "kind": "article",
-      "date": "2026-12-17T09:18:12+00:00",
-      "score": 64
-    },
-    {
-      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-      "url": "https://arxiv.org/abs/2612.25152",
-      "description": "Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and distribute t",
-      "source": "arXiv AI",
-      "category": "Research",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 45
-    },
-    {
-      "title": "Calibrating Agentic LLMs for Clinical Prediction",
-      "url": "https://arxiv.org/abs/2612.25160",
-      "description": "Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 51
-    },
-    {
-      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
-      "url": "https://arxiv.org/abs/2612.25177",
-      "description": "Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly studies this relationship by progressively removing ",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
-      "url": "https://arxiv.org/abs/2612.25198",
-      "description": "Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchical rubrics, but creating them ",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 54
-    },
-    {
-      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
-      "url": "https://arxiv.org/abs/2612.25217",
-      "description": "Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical performance. Here we present AIDE, ",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 51
-    },
-    {
-      "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
-      "url": "https://arxiv.org/abs/2612.25247",
-      "description": "Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requirements. Although existing TCAD agents have established an initial paradigm for natural-language-driven device optimization using la",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-      "url": "https://arxiv.org/abs/2612.25282",
-      "description": "Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement must continue as user needs and operating conditi",
-      "source": "arXiv AI",
-      "category": "Research",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 45
-    },
-    {
-      "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
-      "url": "https://arxiv.org/abs/2612.25352",
-      "description": "Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), and Skills hold how it works (Wang et al., 2023; Anthropic, 2025). Both decide what enters the prompt, but neither governs what the prompt costs. For long",
-      "source": "arXiv AI",
-      "category": "Hardware",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 51
-    },
-    {
-      "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
-      "url": "https://arxiv.org/abs/2612.25357",
-      "description": "This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic correspondences between heterogeneous data models and to diagnose why they fail. It targets interop",
-      "source": "arXiv AI",
-      "category": "Research",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 45
-    },
-    {
-      "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
-      "url": "https://arxiv.org/abs/2612.25373",
-      "description": "Canadian wildfires pose a growing threat to ecosystems, communities, and infrastructure, highlighting the need for reliable spatial predictions of wildfire risk. While process-based simulators (such as BurnP3/BurnP3+) are widely used for long-term hazard assessment, they are not ",
-      "source": "arXiv AI",
-      "category": "Research",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 45
-    },
-    {
-      "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
-      "url": "https://arxiv.org/abs/2612.25399",
-      "description": "Alpha factors are the predictive market signals at the core of systematic investing. Their discovery is automated today by evolutionary search over candidate formulas, and the newest systems place large language models inside that loop for mutation and recombination. In this pape",
-      "source": "arXiv AI",
-      "category": "Research",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 57
-    },
-    {
-      "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
-      "url": "https://arxiv.org/abs/2612.25402",
-      "description": "Legal article retrieval remains challenging because users often describe legal problems using informal and context-dependent language, whereas legal statutes rely on formal and abstract terminology. Existing retrieval approaches mainly focus on textual similarity and struggle to ",
-      "source": "arXiv AI",
-      "category": "Hardware",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 51
-    },
-    {
-      "title": "Towards Pretraining and Scaling Pure Boolean Language Models",
-      "url": "https://arxiv.org/abs/2612.25444",
-      "description": "Language models normally store real-valued weight matrices in every layer and update them by gradient descent. Training a Boolean logic circuit instead requires choosing the input wires and truth table of each gate while earlier layers are also changing. We ask whether next-token",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 51
-    },
-    {
-      "title": "Learning Latent Specifications from Structural Peers",
-      "url": "https://arxiv.org/abs/2612.25449",
-      "description": "Evaluating software correctness, from testing to formal verification, requires validating a program against a complete set of specifications, yet many codebases lack complete descriptions of their intended behavior. General properties such as memory safety rule out important clas",
-      "source": "arXiv AI",
-      "category": "Research",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 45
-    },
-    {
-      "title": "When Do Attribution Graphs Recover Model Interactions? A Held-Out Audit for Feature Modules",
-      "url": "https://arxiv.org/abs/2612.25463",
-      "description": "When do feature attributions reveal which inputs a predictor uses together? Under a common product distribution for background and evaluation, the connected components of the positive covariance graph of exact marginal Shapley values identify the finest additive partition. Yet tw",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "Can LLMs Plan Without PDDL Post-Training?",
-      "url": "https://arxiv.org/abs/2612.25471",
-      "description": "In the last few years, large language models (LLMs) have improved their capabilities in PDDL planning. The main driver of this improvement is the so-called post-training of reasoning models: LLMs trained with chain-of-thought supervision and reinforcement learning as a later stag",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 51
-    },
-    {
-      "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
-      "url": "https://arxiv.org/abs/2612.25603",
-      "description": "Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these tasks typically lack the machine learning expertise",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 54
-    },
-    {
-      "title": "Aligning scientific language-model agents at methodological decision points",
-      "url": "https://arxiv.org/abs/2612.25625",
-      "description": "Scientific agents built from large language models (LLMs) can run a workflow without error and report a plausible result even when the method they chose is not the one scientific best practice calls for, resulting in grossly incorrect reported values and scientific misinterpretat",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 51
-    },
-    {
-      "title": "FEAL: The First Exam for Agentic Laboratories",
-      "url": "https://arxiv.org/abs/2612.25628",
-      "description": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has fa",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models",
-      "url": "https://arxiv.org/abs/2612.25630",
-      "description": "Global constraints in Constraint Programming (CP) allow users to declare high-level structure which a CP solver handles using specialized algorithms. In contrast, Mixed-Integer Programming (MIP) admits only linear constraints, which often obfuscate combinatorial structure and can",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 57
-    },
-    {
-      "title": "Geometry and collective bubble response govern force generation in bubble-driven acoustic robots",
-      "url": "https://arxiv.org/abs/2612.25162",
-      "description": "Small-scale acoustic robots can be actuated remotely through bubbles embedded in their surface. However, increasing the number of bubbles does not necessarily increase the total force. Here, we investigate how the geometry surrounding the bubbles and their collective response wit",
-      "source": "arXiv Robotics",
-      "category": "Robotics",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "Toward Low-Altitude Electromagnetic Embodied Intelligence:An Ultra-Broad-Spectrum World Action Modeling Framework",
-      "url": "https://arxiv.org/abs/2612.25164",
-      "description": "Emerging low-altitude demands are driving networks from connectivity infrastructure toward task-oriented embodied intelligent systems. As heterogeneous electromagnetic capabilities converge on unmanned aerial vehicle (UAV) platforms, the coordinated use of ultra-broad-spectrum (U",
-      "source": "arXiv Robotics",
-      "category": "Robotics",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 57
-    },
-    {
-      "title": "AMPLIFIED: A Modular Toolchain for Evaluating Deliberative Planning and Verifiable Execution in Robotics",
-      "url": "https://arxiv.org/abs/2612.25167",
-      "description": "The wide catalogue of planners enables mission-planning solutions to be tailored to assumptions made on the environment and user needs. However, in robotics, the execution of plans and policies created by these planners is not always straightforward, because autonomous robots dep",
-      "source": "arXiv Robotics",
-      "category": "Robotics",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 54
-    },
-    {
-      "title": "Ad hoc Protocols with Code-as-Policy for Decentralized Multi-Robot Control",
-      "url": "https://arxiv.org/abs/2612.25186",
-      "description": "Robots deployed in the wild will often need to collaborate with robots they have never encountered before. Successful coordination may require going beyond high-level planning to establishing coupled low-level control to overcome partial observability, information asymmetry, or h",
-      "source": "arXiv Robotics",
-      "category": "Robotics",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "Towards LLM-Driven Automated Testing of small Uncrewed Aerial Systems",
-      "url": "https://arxiv.org/abs/2612.25189",
-      "description": "Autonomous small Uncrewed Aerial Systems (sUAS), or drones, are increasingly driven by complex AI components and deployed in safety-critical missions. Their behavior emerges from interactions among mission logic, flight controllers, onboard autonomy, vehicle configuration, and un",
-      "source": "arXiv Robotics",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "Industrial-Grade Visual Odometry: Tightly Coupled Encoder Fusion in cuVSLAM",
-      "url": "https://arxiv.org/abs/2612.25196",
-      "description": "Visual odometry provides accurate motion estimates and constrains drift by tracking persistent scene landmarks, but can fail under low texture or visual corruption and lacks direct metric scale in monocular configurations. Wheel encoders provide complementary metric motion constr",
-      "source": "arXiv Robotics",
-      "category": "Robotics",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 45
-    },
-    {
-      "title": "Large Language Models on Social Robots: The Cost of Remote Placement and a Pre-Build Decision Procedure",
-      "url": "https://arxiv.org/abs/2612.25201",
-      "description": "Between 2023 and 2026, social robotics adopted large language models by placing them off the device; this critical review asks what that placement cost in deployment, interaction, and evidence. It reads the literature for four things: where computation runs, how interaction fails",
-      "source": "arXiv Robotics",
-      "category": "Robotics",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 51
-    },
-    {
-      "title": "MachinePlan-10K: A BRep-Based Synthetic Dataset for Machining Process Planning with Tool-Aware Feature Sampling",
-      "url": "https://arxiv.org/abs/2612.25209",
-      "description": "We present a dataset developed for machining process planning. The dataset was generated using Siemens Designcenter NX and contains 10,000 unique, validated parts as BRep geometries, along with wireframe and shaded CAD images, associated process plans, in-process workpiece (IPW) ",
-      "source": "arXiv Robotics",
-      "category": "Robotics",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 45
-    },
-    {
-      "title": "Kinematic analysis of structural mechanics based on AI Agent",
-      "url": "https://arxiv.org/abs/2612.25257",
-      "description": "Kinematic analysis is a foundational task in structural mechanics for determining the geometric composition and stability of planar bar systems. This paper develops an agent system based on the LangChain framework for structural mechanics kinematic analysis. The system takes a la",
-      "source": "arXiv Robotics",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 51
-    },
-    {
-      "title": "RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents",
-      "url": "https://arxiv.org/abs/2612.25287",
-      "description": "Robot-use agents powered by foundation models have emerged as a promising paradigm for general-purpose robotic manipulation, bringing strong reasoning and planning capabilities to physical tasks. However, their substantial inference latency threatens reliable deployment in dynami",
-      "source": "arXiv Robotics",
-      "category": "Robotics",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 57
-    },
-    {
-      "title": "EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations",
-      "url": "https://arxiv.org/abs/2612.25410",
-      "description": "We present EgoTrack, a two-stage framework for learning humanoid loco-manipulation from egocentric human demonstrations with limited teleoperation. A shared whole-body action space connects public videos, task demonstrations recorded without a robot, and teleoperated episodes. In",
-      "source": "arXiv Robotics",
-      "category": "Robotics",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 51
-    },
-    {
-      "title": "SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation",
-      "url": "https://arxiv.org/abs/2612.25417",
-      "description": "Recent advances in vision-language agents have enabled strong zero-shot performance on semantically grounded robot manipulation tasks, such as long-horizon pick-and-place tasks. However, their effectiveness remains limited in more complex tasks like real-world garment unfolding, ",
-      "source": "arXiv Robotics",
-      "category": "Robotics",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 57
-    },
-    {
-      "title": "Stereo Visual Navigation for Global Displacement Prediction of Autonomous Vehicles in GNSS-Compromised Environments",
-      "url": "https://arxiv.org/abs/2612.25559",
-      "description": "Reliable vehicle localization remains challenging in Global Navigation Satellite System (GNSS)-compromised and GNSS-denied environments where satellite positioning may become unavailable, degraded, or vulnerable to interference and spoofing. This paper presents a stereo visual na",
-      "source": "arXiv Robotics",
-      "category": "Robotics",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "Sample-Efficient Coverage of Pareto Fronts for Multi-Objective Robot Planning",
-      "url": "https://arxiv.org/abs/2612.25613",
-      "description": "In many scenarios, robot planning requires simultaneously optimizing multiple competing objectives. The Pareto front represents the optimal trade-offs among these objectives. However, computing the full Pareto front is often computationally intractable, motivating the problem of ",
-      "source": "arXiv Robotics",
-      "category": "Robotics",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "World-Model-Based System Identification and Adaptive Humanoid Control",
-      "url": "https://arxiv.org/abs/2612.25700",
-      "description": "Efficient and reliable system identification is essential for bridging the sim-to-real gap and adapting robot policies to changing physical conditions. We present WMsysID, which leverages differentiable world models for system identification in both model-based and model-free rei",
-      "source": "arXiv Robotics",
-      "category": "Robotics",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 51
-    },
-    {
-      "title": "Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors",
-      "url": "https://arxiv.org/abs/2612.25705",
-      "description": "Cooperative simultaneous localization and mapping (C-SLAM) underpins emerging multi-agent applications such as collaborative AR/VR and multi-agent robotics. While decentralized C-SLAM removes the reliance on central infrastructure, existing systems typically exchange sparse visua",
-      "source": "arXiv Robotics",
-      "category": "Robotics",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 45
-    },
-    {
-      "title": "Separating Benign Micro-Slip from Grasp Failure: Cross-Gripper FiLM Tactile-Wrist Fusion and Cost-Aware Reflex Control under Stribeck Contact",
-      "url": "https://arxiv.org/abs/2612.25707",
-      "description": "Fingertip tactile sensors can detect local slip before a grasp fails, but local slip can also occur during successful grasps. We study this distinction in 2,800 simulated MuJoCo episodes across five grippers and seven manipulation tasks. A heuristic tactile shear-lag detector rea",
-      "source": "arXiv Robotics",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "RoboQuiz 1.0: Towards General Physical Agents",
-      "url": "https://arxiv.org/abs/2612.25717",
-      "description": "A general physical agent must understand a goal, anticipate the consequences of its actions, and adapt as it acts. RoboQuiz 1.0 evaluates these abilities across four tracks: embodied agency, physical foresight, simulation deployment, and real-world deployment. The simulation trac",
-      "source": "arXiv Robotics",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design",
-      "url": "https://arxiv.org/abs/2612.25718",
-      "description": "Designing high-performing artifacts under hard validity constraints and expensive evaluations remains challenging. LLM-based methods often spend substantial tokens on low-level design edits, whereas specialized optimizers typically require offline data collection and model traini",
-      "source": "arXiv Robotics",
-      "category": "Robotics",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 54
-    },
-    {
-      "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
-      "url": "https://arxiv.org/abs/2612.25719",
-      "description": "A robot localizing a lumbar vertebra under a limited acquisition budget must choose each probe motion before it can see the candidate images. A clear view may repeat a boundary already observed and do little to reduce localization error. We introduce Sequential Cross-modal Observ",
-      "source": "arXiv Robotics",
-      "category": "Robotics",
-      "kind": "research paper",
-      "date": "2026-12-17T05:00:00+00:00",
-      "score": 48
     },
     {
       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
