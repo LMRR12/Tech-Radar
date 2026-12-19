@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:11:14.103155+00:00",
+  "generated_at": "2026-12-19T21:21:32.184186+00:00",
   "items": [
     {
       "title": "NVIDIA / physicsnemo",
@@ -8,7 +8,7 @@
       "source": "GitHub Trending",
       "category": "Industry",
       "kind": "repository",
-      "date": "2026-12-19T17:11:12.980890+00:00",
+      "date": "2026-12-19T21:21:30.994932+00:00",
       "score": 61
     },
     {
@@ -18,7 +18,7 @@
       "source": "GitHub Trending",
       "category": "AI",
       "kind": "repository",
-      "date": "2026-12-19T17:11:12.980865+00:00",
+      "date": "2026-12-19T21:21:30.994911+00:00",
       "score": 58
     },
     {
@@ -28,7 +28,7 @@
       "source": "GitHub Trending",
       "category": "Software",
       "kind": "repository",
-      "date": "2026-12-19T17:11:12.980842+00:00",
+      "date": "2026-12-19T21:21:30.994890+00:00",
       "score": 58
     },
     {
@@ -38,7 +38,7 @@
       "source": "GitHub Trending",
       "category": "Open Source",
       "kind": "repository",
-      "date": "2026-12-19T17:11:12.980819+00:00",
+      "date": "2026-12-19T21:21:30.994869+00:00",
       "score": 55
     },
     {
@@ -48,7 +48,7 @@
       "source": "GitHub Trending",
       "category": "Open Source",
       "kind": "repository",
-      "date": "2026-12-19T17:11:12.980790+00:00",
+      "date": "2026-12-19T21:21:30.994847+00:00",
       "score": 55
     },
     {
@@ -58,7 +58,7 @@
       "source": "GitHub Trending",
       "category": "Open Source",
       "kind": "repository",
-      "date": "2026-12-19T17:11:12.980767+00:00",
+      "date": "2026-12-19T21:21:30.994824+00:00",
       "score": 55
     },
     {
@@ -68,7 +68,7 @@
       "source": "GitHub Trending",
       "category": "AI",
       "kind": "repository",
-      "date": "2026-12-19T17:11:12.980742+00:00",
+      "date": "2026-12-19T21:21:30.994778+00:00",
       "score": 58
     },
     {
@@ -78,7 +78,7 @@
       "source": "GitHub Trending",
       "category": "AI",
       "kind": "repository",
-      "date": "2026-12-19T17:11:12.980717+00:00",
+      "date": "2026-12-19T21:21:30.994756+00:00",
       "score": 58
     },
     {
@@ -88,7 +88,7 @@
       "source": "GitHub Trending",
       "category": "Industry",
       "kind": "repository",
-      "date": "2026-12-19T17:11:12.980690+00:00",
+      "date": "2026-12-19T21:21:30.994732+00:00",
       "score": 58
     },
     {
@@ -98,7 +98,7 @@
       "source": "GitHub Trending",
       "category": "Open Source",
       "kind": "repository",
-      "date": "2026-12-19T17:11:12.980667+00:00",
+      "date": "2026-12-19T21:21:30.994710+00:00",
       "score": 55
     },
     {
@@ -108,7 +108,7 @@
       "source": "GitHub Trending",
       "category": "AI",
       "kind": "repository",
-      "date": "2026-12-19T17:11:12.980646+00:00",
+      "date": "2026-12-19T21:21:30.994690+00:00",
       "score": 58
     },
     {
@@ -118,7 +118,7 @@
       "source": "GitHub Trending",
       "category": "Open Source",
       "kind": "repository",
-      "date": "2026-12-19T17:11:12.980621+00:00",
+      "date": "2026-12-19T21:21:30.994667+00:00",
       "score": 55
     },
     {
@@ -128,83 +128,333 @@
       "source": "GitHub Trending",
       "category": "Open Source",
       "kind": "repository",
-      "date": "2026-12-19T17:11:12.980573+00:00",
+      "date": "2026-12-19T21:21:30.994625+00:00",
       "score": 55
     },
     {
-      "title": "Show HN: SqliteKernel – Embedded Database Engine as Kernel (WIP)",
-      "url": "https://github.com/ronfriedhaber/SqliteKernel",
-      "description": "The project is an attempt at designing a workload-specific microkernel, hopefully enabling better I/O latency and throughput. Presently there exist basic drivers for a QEMU environment, and working on a possible linux driver bridge. The system is mostly written in Rust (except of",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "description": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "source": "TechCrunch",
+      "category": "AI",
+      "kind": "article",
+      "date": "2026-12-19T20:43:28+00:00",
+      "score": 48
+    },
+    {
+      "title": "Show HN: Sideband FM - RSS alternative with signatures and public edit history",
+      "url": "https://github.com/skorotkiewicz/sideband-fm",
+      "description": "Article URL: https://github.com/skorotkiewicz/sideband-fm Comments URL: https://news.ycombinator.com/item?id=50969807 Points: 1 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-19T20:32:06+00:00",
+      "score": 45
+    },
+    {
+      "title": "Show HN: Fursoy – 64-Bit OoO RISC-V CPU Booting Alpine Linux on AWS F2 FPGA",
+      "url": "https://fursoy.com/",
+      "description": "Article URL: https://fursoy.com/ Comments URL: https://news.ycombinator.com/item?id=50969692 Points: 1 # Comments: 0",
       "source": "Hacker News / Show",
       "category": "Software",
       "kind": "article",
-      "date": "2026-12-19T16:49:55+00:00",
-      "score": 48
+      "date": "2026-12-19T20:22:00+00:00",
+      "score": 51
     },
     {
-      "title": "Show HN: Fresh Remote Roles – jobs aggregator with remote jobs",
-      "url": "https://freshremoteroles.com",
-      "description": "Article URL: https://freshremoteroles.com Comments URL: https://news.ycombinator.com/item?id=50966986 Points: 1 # Comments: 0",
+      "title": "Show HN: GS-Base – high-performance data management tool with minimal footprint",
+      "url": "https://citadel5.com/gs-base.html",
+      "description": "GS-Base provides fast native editing of CSV, text, Excel, xBase, SQLite and MySQL data, including files of 4 GB and larger, opening and saving them directly without format conversion, while keeping all data in RAM. Features added since the previous post: * Comparing tables in man",
       "source": "Hacker News / Show",
       "category": "Open Source",
       "kind": "article",
-      "date": "2026-12-19T16:47:35+00:00",
+      "date": "2026-12-19T20:16:01+00:00",
       "score": 45
     },
     {
-      "title": "Show HN: A Gym for Our Brains",
-      "url": "https://thebackpage.vercel.app/",
-      "description": "It feels like I’m thinking less and less the more I use AI. We invented gyms when machines took over much of our physical labor. Similarly, I wanted to build a daily puzzle to continue exercising our brain. Today’s question: what’s the next date after today where all 8 digits are",
+      "title": "Show HN: VeriLine – SoC Approval and LLM gateway attestation for AI code",
+      "url": "https://veriline.org",
+      "description": "Article URL: https://veriline.org Comments URL: https://news.ycombinator.com/item?id=50969600 Points: 1 # Comments: 0",
       "source": "Hacker News / Show",
       "category": "AI",
       "kind": "article",
-      "date": "2026-12-19T16:43:42+00:00",
+      "date": "2026-12-19T20:13:15+00:00",
+      "score": 51
+    },
+    {
+      "title": "Show HN: Leaked tech emails, audio, and video recordings",
+      "url": "https://theleakarchive.vercel.app/",
+      "description": "Article URL: https://theleakarchive.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=50969584 Points: 1 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "AI",
+      "kind": "article",
+      "date": "2026-12-19T20:11:53+00:00",
       "score": 48
     },
     {
-      "title": "Show HN: AlphaBurgundy – a self-play engine for Castles of Burgundy",
-      "url": "https://tabletopzero.com/writing/building-alphaburgundy/",
-      "description": "Article URL: https://tabletopzero.com/writing/building-alphaburgundy/ Comments URL: https://news.ycombinator.com/item?id=50966841 Points: 1 # Comments: 0",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "source": "TechCrunch",
+      "category": "Research",
+      "kind": "article",
+      "date": "2026-12-19T20:05:57+00:00",
+      "score": 51
+    },
+    {
+      "title": "Show HN: CrabPad – A local-first Rust notebook with a live Stack/Heap visualizer",
+      "url": "https://github.com/sumant1122/crabpad",
+      "description": "Hey HN! I built CrabPad as a lightweight, local-first alternative to setting up Python + Jupyter + evcxr just to learn and experiment with Rust. Would love feedback on the visualizer heuristics, compiler error UX, or what would make this more useful for learning Rust! Comments UR",
       "source": "Hacker News / Show",
       "category": "Open Source",
       "kind": "article",
-      "date": "2026-12-19T16:36:51+00:00",
+      "date": "2026-12-19T19:59:12+00:00",
       "score": 45
     },
     {
-      "title": "Show HN: Pieria – Open-source museum art for any screen, no subscription",
-      "url": "https://github.com/pieria-art/Pieria",
-      "description": "Demo: https://demo.pieria.org Video: https://www.youtube.com/watch?v=ps1z6XsLLRI This started several months ago when I was researching digital art frames. I found a lot of paywalled proprietary junk, often expecting a monthly fee to display what was basically public domain artwo",
+      "title": "Show HN: PRPL alpha 5 – zero-GC language with hard memory caps, Z3 proofs",
+      "url": "https://prpl.sndv.xyz/index.html",
+      "description": "Article URL: https://prpl.sndv.xyz/index.html Comments URL: https://news.ycombinator.com/item?id=50969269 Points: 1 # Comments: 1",
+      "source": "Hacker News / Show",
+      "category": "Hardware",
+      "kind": "article",
+      "date": "2026-12-19T19:48:45+00:00",
+      "score": 48
+    },
+    {
+      "title": "Show HN: Jazz Report – Live jazz listings across 100 NYC venues",
+      "url": "https://jazz.report/",
+      "description": "Article URL: https://jazz.report/ Comments URL: https://news.ycombinator.com/item?id=50969201 Points: 3 # Comments: 1",
       "source": "Hacker News / Show",
       "category": "Open Source",
       "kind": "article",
-      "date": "2026-12-19T16:36:29+00:00",
+      "date": "2026-12-19T19:41:49+00:00",
       "score": 45
     },
     {
-      "title": "Show HN: Tasklings: turn a CC/Codex session that went well into a reusable agent",
-      "url": "https://github.com/sshah03/tasklings",
-      "description": "My feeling lately has been that I enjoy using terminal interfaces (Claude Code, Codex, Pi, etc...) as my gateway into doing anything with LLMs over all other tooling. To this effect I also have been putting together a spreadsheet where each cell can be a terminal session ( https:",
+      "title": "Show HN: Dear Refrain – Turn memories into a personalised custom song",
+      "url": "https://custom-song.net/",
+      "description": "Article URL: https://custom-song.net/ Comments URL: https://news.ycombinator.com/item?id=50969200 Points: 1 # Comments: 0",
       "source": "Hacker News / Show",
       "category": "AI",
       "kind": "article",
-      "date": "2026-12-19T16:27:02+00:00",
+      "date": "2026-12-19T19:41:42+00:00",
       "score": 48
     },
     {
-      "title": "Show HN: Weeknights – A meal planner your agent can use",
-      "url": "https://weeknights.org/",
-      "description": "Weeknights is a recipe book and meal planner that connects to your existing AI agent. It provides structure for your agent to store meals, build your grocery list, print nice recipe pages that are formatted well. And be a toolkit for your agent to successfully help you plan meals",
+      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "description": "Article URL: https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50969015 Points: 62 # Comments: 16",
+      "source": "Hacker News",
+      "category": "AI",
+      "kind": "article",
+      "date": "2026-12-19T19:26:41+00:00",
+      "score": 58
+    },
+    {
+      "title": "Show HN: BlueSki – an open-source macOS desktop assistant",
+      "url": "https://github.com/gvbytes/BlueSki",
+      "description": "Article URL: https://github.com/gvbytes/BlueSki Comments URL: https://news.ycombinator.com/item?id=50968984 Points: 2 # Comments: 1",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-19T19:23:59+00:00",
+      "score": 45
+    },
+    {
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "description": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services.",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-19T19:18:21+00:00",
+      "score": 55
+    },
+    {
+      "title": "Show HN: A terminal-native lore game (2026 AI), written in Rust+ratatui",
+      "url": "https://gitlab.com/snipedbywifi/trawminal",
+      "description": "Hey HN readers! I'm snipedbywifi ( https://gitlab.com/snipedbywifi ), and the title may seem familiar to y'all HN lurkers [0] DISCLOSURE (AI): AI implementation, AI-drafted and human-edited lore. Anyways, Trawminal is a game where you play as a software engineer that was just lai",
       "source": "Hacker News / Show",
       "category": "AI",
       "kind": "article",
-      "date": "2026-12-19T16:17:00+00:00",
+      "date": "2026-12-19T19:08:13+00:00",
       "score": 48
+    },
+    {
+      "title": "Show HN: Just Lock In – startup ideas from real complaints",
+      "url": "https://justlock.in",
+      "description": "Every week, Just Lock In reads the posts where people complain about the same problem over and over, and turns them into 20 startup ideas. Each idea shows the posts behind it, who's already building it (including YC companies), and a demand score. Comments URL: https://news.ycomb",
+      "source": "Hacker News / Show",
+      "category": "Industry",
+      "kind": "article",
+      "date": "2026-12-19T19:08:09+00:00",
+      "score": 51
+    },
+    {
+      "title": "Show HN: Mac Disk Guardian – a read-only disk usage analyzer for macOS",
+      "url": "https://github.com/gulbaki/mac-disk-guardian",
+      "description": "Article URL: https://github.com/gulbaki/mac-disk-guardian Comments URL: https://news.ycombinator.com/item?id=50968752 Points: 1 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-19T19:05:34+00:00",
+      "score": 45
+    },
+    {
+      "title": "Show HN: Generate clip-art word posters from 2005",
+      "url": "https://postermaker2000.com/",
+      "description": "Sick of seeing LLM-generated posters everywhere, I took matters in my own hand and built a website that generates posters using an LLM. However, the posters look like they were made 20 years ago. The clip-art it uses is pre-ai. Comments URL: https://news.ycombinator.com/item?id=5",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-19T18:50:39+00:00",
+      "score": 45
+    },
+    {
+      "title": "Show HN: Termon – Offline browser-style terminal with live Ctrl+Shift+T undo",
+      "url": "https://github.com/localhost-server/Termon",
+      "description": "Article URL: https://github.com/localhost-server/Termon Comments URL: https://news.ycombinator.com/item?id=50968465 Points: 1 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-19T18:38:57+00:00",
+      "score": 48
+    },
+    {
+      "title": "Show HN: I Rebuilt Apple's First Offices",
+      "url": "https://designshippers.com/apple/",
+      "description": "Article URL: https://designshippers.com/apple/ Comments URL: https://news.ycombinator.com/item?id=50968460 Points: 2 # Comments: 2",
+      "source": "Hacker News / Show",
+      "category": "Industry",
+      "kind": "article",
+      "date": "2026-12-19T18:38:46+00:00",
+      "score": 48
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "description": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Scienc",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-19T18:29:30+00:00",
+      "score": 55
+    },
+    {
+      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+      "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+      "description": "Article URL: https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege Comments URL: https://news.ycombinator.com/item?id=50968279 Points: 95 # Comments: 32",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-19T18:23:30+00:00",
+      "score": 55
+    },
+    {
+      "title": "Show HN: Nebula – an embeddable MicroVM and container runtime for desktop apps",
+      "url": "https://github.com/Flux159/nebula",
+      "description": "Hi HN, I'm sharing a project that I made a few months ago that has gotten some traction due to an gaming app I released on top of it. I think that the gaming app is fun, but the interesting portion for the HN audience is the infrastructure that made it possible - nebula. Nebula i",
+      "source": "Hacker News / Show",
+      "category": "AI",
+      "kind": "article",
+      "date": "2026-12-19T18:22:57+00:00",
+      "score": 48
+    },
+    {
+      "title": "Show HN: Guise – A profile switcher for Claude Code, Codex, and other CLI tools",
+      "url": "https://guise.nightmode.dev/",
+      "description": "I work across multiple contracts, each with its own GitHub, cloud, and AI coding accounts. I got tired of switching accounts in half a dozen CLI tools every time I changed projects, so I built Guise to switch them all at once, either with a single command or automatically when I ",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-19T18:13:08+00:00",
+      "score": 45
+    },
+    {
+      "title": "Show HN: Memory Mix, Ephemeral family photo slideshows, no accounts or install",
+      "url": "https://memorymix.pages.dev/",
+      "description": "Last Christmas we had a big show of the favorite Photos of my Family members in 2025. I had this Idea to gather 12 photos per person, ~1 Picture per months and turn it into a Slideshow on the TV. For this year, I stepped up the production quality! :) You can use it too! Comments ",
+      "source": "Hacker News / Show",
+      "category": "Hardware",
+      "kind": "article",
+      "date": "2026-12-19T18:09:30+00:00",
+      "score": 48
+    },
+    {
+      "title": "Show HN: House of Cards Intro (Palo Alto Remix)",
+      "url": "https://www.youtube.com/watch?v=JEJPDlj5MFI",
+      "description": "I asked GPT 6.3 Astra to recreate the House of Cards (Netflix series) intro video using Palo Alto instead of Washington DC. It took about 2 hours total between computer and rendering. The model sourced photos from the internet for each scene, recreated each in Blender, rendered t",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-19T18:06:32+00:00",
+      "score": 45
+    },
+    {
+      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+      "description": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+      "source": "TechCrunch",
+      "category": "Industry",
+      "kind": "article",
+      "date": "2026-12-19T18:00:00+00:00",
+      "score": 45
+    },
+    {
+      "title": "Brilliant computer chip Diné weaving",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "description": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 84 # Comments: 10",
+      "source": "Hacker News",
+      "category": "Hardware",
+      "kind": "article",
+      "date": "2026-12-19T17:58:06+00:00",
+      "score": 58
+    },
+    {
+      "title": "Are we over Electron yet?",
+      "url": "https://areweoverelectronyet.com/",
+      "description": "Article URL: https://areweoverelectronyet.com/ Comments URL: https://news.ycombinator.com/item?id=50967898 Points: 102 # Comments: 64",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-19T17:52:01+00:00",
+      "score": 55
+    },
+    {
+      "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
+      "description": "Article URL: https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50967791 Points: 114 # Comments: 16",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-19T17:41:49+00:00",
+      "score": 55
+    },
+    {
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "description": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 41 # Comments: 3",
+      "source": "Hacker News",
+      "category": "AI",
+      "kind": "article",
+      "date": "2026-12-19T17:41:33+00:00",
+      "score": 58
+    },
+    {
+      "title": "The best gadgets to make traveling easier this holiday season",
+      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+      "description": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+      "source": "TechCrunch",
+      "category": "Industry",
+      "kind": "article",
+      "date": "2026-12-19T17:23:18+00:00",
+      "score": 45
     },
     {
       "title": "Low Tech Webring Directory",
       "url": "https://emreed.net/LowTech_Directory",
-      "description": "Article URL: https://emreed.net/LowTech_Directory Comments URL: https://news.ycombinator.com/item?id=50966622 Points: 16 # Comments: 2",
+      "description": "Article URL: https://emreed.net/LowTech_Directory Comments URL: https://news.ycombinator.com/item?id=50966622 Points: 73 # Comments: 22",
       "source": "Hacker News",
       "category": "Software",
       "kind": "article",
@@ -212,24 +462,14 @@
       "score": 55
     },
     {
-      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "url": "https://github.com/the-shop/mitnc",
-      "description": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 206 # Comments: 51",
+      "description": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1306 # Comments: 353",
       "source": "Hacker News",
       "category": "Software",
       "kind": "article",
       "date": "2026-12-19T16:14:51+00:00",
       "score": 55
-    },
-    {
-      "title": "Show HN: ClimaGrid – Open-source weather risk analysis for power grids",
-      "url": "https://climagrid-demo.fly.dev",
-      "description": "Leave blank. Comments URL: https://news.ycombinator.com/item?id=50966573 Points: 1 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-19T16:12:57+00:00",
-      "score": 45
     },
     {
       "title": "Liquid electrodes in silicone tubes offer new opportunities for soft, self-sensing artificial muscles",
@@ -242,69 +482,9 @@
       "score": 48
     },
     {
-      "title": "Show HN: PicTempo – Turn photos into an MP4 slideshow in the browser",
-      "url": "https://photo2video.org/",
-      "description": "Article URL: https://photo2video.org/ Comments URL: https://news.ycombinator.com/item?id=50966477 Points: 1 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-19T16:07:06+00:00",
-      "score": 48
-    },
-    {
-      "title": "Show HN: MyEnhancer – AI photo enhancer with daily free credits",
-      "url": "https://myenhancer.com",
-      "description": "Article URL: https://myenhancer.com Comments URL: https://news.ycombinator.com/item?id=50966447 Points: 1 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "AI",
-      "kind": "article",
-      "date": "2026-12-19T16:05:56+00:00",
-      "score": 48
-    },
-    {
-      "title": "Show HN: Last Copy – the library from my novel, real code with a deliberate flaw",
-      "url": "https://github.com/lastcopy/lastcopy",
-      "description": "Article URL: https://github.com/lastcopy/lastcopy Comments URL: https://news.ycombinator.com/item?id=50966426 Points: 1 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-19T16:04:04+00:00",
-      "score": 48
-    },
-    {
-      "title": "Show HN: AgentDeck – E2EE Mobile Remote for Claude Code, Codex, and ACP Agents",
-      "url": "https://github.com/mantou132/AgentDeck",
-      "description": "Article URL: https://github.com/mantou132/AgentDeck Comments URL: https://news.ycombinator.com/item?id=50966416 Points: 1 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "AI",
-      "kind": "article",
-      "date": "2026-12-19T16:03:17+00:00",
-      "score": 48
-    },
-    {
-      "title": "Show HN: First Person Tales – a roleplay with LLM app",
-      "url": "https://github.com/ElunGR/first-person-tales",
-      "description": "I got into roleplay with LLM lately, yet platforms that I have tried felt limited. So I made a small app with simplest design that works fine. You create your character and describe world (optional) and then just play, there are enough of utility tools such as image generation, t",
-      "source": "Hacker News / Show",
-      "category": "AI",
-      "kind": "article",
-      "date": "2026-12-19T16:02:17+00:00",
-      "score": 48
-    },
-    {
-      "title": "Show HN: Make gift wrap with fluid marbling and AI photo remix, pick it up today",
-      "url": "https://WrapPresents.com",
-      "description": "I built this because I wanted to enjoy playing with a marbling fluid simulator and thought it would look pretty good as wrapping paper. In order to get in time for Christmas, it looks up local printers in your area and exports the correct print file for them. (note: Walgreens and",
-      "source": "Hacker News / Show",
-      "category": "AI",
-      "kind": "article",
-      "date": "2026-12-19T15:59:50+00:00",
-      "score": 48
-    },
-    {
       "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
       "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-      "description": "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/ Comments URL: https://news.ycombinator.com/item?id=50966333 Points: 44 # Comments: 6",
+      "description": "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/ Comments URL: https://news.ycombinator.com/item?id=50966333 Points: 236 # Comments: 69",
       "source": "Hacker News",
       "category": "Software",
       "kind": "article",
@@ -312,39 +492,9 @@
       "score": 55
     },
     {
-      "title": "Semantic Versioning Is Dead",
-      "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
-      "description": "Article URL: https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html Comments URL: https://news.ycombinator.com/item?id=50966255 Points: 25 # Comments: 25",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-19T15:53:34+00:00",
-      "score": 55
-    },
-    {
-      "title": "Show HN: PlayStation and Xbox remote gaming in the web browser",
-      "url": "https://warpdesk.app/console",
-      "description": "Article URL: https://warpdesk.app/console Comments URL: https://news.ycombinator.com/item?id=50966172 Points: 1 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-19T15:46:45+00:00",
-      "score": 48
-    },
-    {
-      "title": "Show HN: Aurum a budgeting app that shows if you will make it to payday",
-      "url": "https://www.aurumapp.org/payday-calculator",
-      "description": "I’m Jason, a 48 y/o in distribution operations who decided to build an app so I can see if I will make it to my next payday. Just put in the calculator (link provided) your current bank balance, next pay date, estimated everyday spending & any bills due before payday. The app doe",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-19T15:25:40+00:00",
-      "score": 45
-    },
-    {
-      "title": "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
-      "url": "https://m.slashdot.org/story/459730",
-      "description": "Article URL: https://m.slashdot.org/story/459730 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 38 # Comments: 23",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "description": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 148 # Comments: 143",
       "source": "Hacker News",
       "category": "Software",
       "kind": "article",
@@ -352,54 +502,34 @@
       "score": 58
     },
     {
-      "title": "Show HN: TermEarth – Terminal-Based SimEarth",
-      "url": "https://github.com/float64co/TermEarth",
-      "description": "Article URL: https://github.com/float64co/TermEarth Comments URL: https://news.ycombinator.com/item?id=50965726 Points: 1 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-19T15:10:13+00:00",
-      "score": 45
-    },
-    {
-      "title": "Show HN: Smartest Country – Live 1v1 country trivia ranked by accuracy",
-      "url": "https://smartestcountry.org/",
-      "description": "Article URL: https://smartestcountry.org/ Comments URL: https://news.ycombinator.com/item?id=50965599 Points: 1 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-19T14:59:38+00:00",
-      "score": 45
-    },
-    {
-      "title": "Show HN: Elephant, donate your disk space to your favorite archive",
-      "url": "https://elephant.stavros.io/",
-      "description": "Hey HN, I had this design in mind for ages and I've been working on it on and off, but after the shutdown of Anna's Archive the other day (and Astra 6.3) I decided to build it. It's not very well-tested yet due to its nature, but I'd appreciate feedback on the general design (her",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-19T14:53:56+00:00",
-      "score": 45
-    },
-    {
-      "title": "Show HN: Open source security rules for Opengrep, tested on real CVEs",
-      "url": "https://github.com/CybeDefend/cybedefend-scanners",
-      "description": "CybeDefend wrote 602 security rules optimised for Opengrep 2.2. They follow user input across functions and files and we tested them on 394 public CVEs before and after the fix. They find 91% of the vulnerable cases of the OWASP Benchmark for Java. Hope it's helpful, it's open so",
-      "source": "Hacker News / Show",
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "description": "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 19 # Comments: 3",
+      "source": "Hacker News",
       "category": "Software",
       "kind": "article",
-      "date": "2026-12-19T14:44:49+00:00",
-      "score": 61
+      "date": "2026-12-19T14:10:05+00:00",
+      "score": 55
     },
     {
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "description": "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 601 # Comments: 218",
+      "description": "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 1511 # Comments: 592",
       "source": "Hacker News",
       "category": "Software",
       "kind": "article",
       "date": "2026-12-19T14:06:24+00:00",
       "score": 55
+    },
+    {
+      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+      "url": "https://spectrum.ieee.org/california-deepfake-law",
+      "description": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred ",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "kind": "article",
+      "date": "2026-12-19T14:00:01+00:00",
+      "score": 45
     },
     {
       "title": "New salt battery design cuts reliance on critical materials for grid storage",
@@ -412,19 +542,9 @@
       "score": 45
     },
     {
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "description": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 179 # Comments: 118",
-      "source": "Hacker News",
-      "category": "AI",
-      "kind": "article",
-      "date": "2026-12-19T13:39:22+00:00",
-      "score": 58
-    },
-    {
-      "title": "The Wastefulness of Tech",
+      "title": "The wastefulness of tech",
       "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-      "description": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.com/item?id=50964784 Points: 268 # Comments: 187",
+      "description": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.com/item?id=50964784 Points: 385 # Comments: 257",
       "source": "Hacker News",
       "category": "Software",
       "kind": "article",
@@ -442,6 +562,16 @@
       "score": 48
     },
     {
+      "title": "Pwning the Wii: Contentbomb",
+      "url": "https://layle.me/posts/contentbomb/",
+      "description": "See also https://layle.me/posts/contentbomb-update/ Comments URL: https://news.ycombinator.com/item?id=50964485 Points: 20 # Comments: 2",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-19T12:47:13+00:00",
+      "score": 55
+    },
+    {
       "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
       "url": "https://news.ycombinator.com/item?id=50962809",
       "description": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure",
@@ -449,26 +579,6 @@
       "category": "AI",
       "kind": "article",
       "date": "2026-12-19T08:04:59+00:00",
-      "score": 58
-    },
-    {
-      "title": "Gitlab.com now supports post-quantum SSH keys",
-      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-      "description": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 234 # Comments: 36",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-19T03:32:27+00:00",
-      "score": 55
-    },
-    {
-      "title": "Ask HN: How can one help improve open models?",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "description": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 365 # Comments: 131",
-      "source": "Hacker News",
-      "category": "AI",
-      "kind": "article",
-      "date": "2026-12-19T03:07:18+00:00",
       "score": 58
     },
     {
@@ -482,9 +592,19 @@
       "score": 48
     },
     {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "description": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 710 # Comments: 739",
+      "source": "Hacker News",
+      "category": "Research",
+      "kind": "article",
+      "date": "2026-12-19T01:45:19+00:00",
+      "score": 61
+    },
+    {
       "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
       "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "description": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 365 # Comments: 223",
+      "description": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 413 # Comments: 247",
       "source": "Hacker News",
       "category": "Software",
       "kind": "article",
@@ -532,43 +652,13 @@
       "score": 61
     },
     {
-      "title": "GTA VI Now Playable at 30 FPS on Linux",
-      "url": "https://portwatch-vi.xyz/",
-      "description": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 631 # Comments: 567",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-18T21:47:17+00:00",
-      "score": 58
-    },
-    {
       "title": "Muse Glimmer 1.5",
       "url": "https://dev.meta.ai/models/muse-glimmer",
-      "description": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 679 # Comments: 198",
+      "description": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 731 # Comments: 218",
       "source": "Hacker News",
       "category": "Software",
       "kind": "article",
       "date": "2026-12-18T21:24:54+00:00",
-      "score": 55
-    },
-    {
-      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-      "description": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 334 # Comments: 127",
-      "source": "Hacker News",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-18T20:56:56+00:00",
-      "score": 58
-    },
-    {
-      "title": "New versions of CockroachDB are going to be closed source",
-      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-      "description": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 423 # Comments: 255",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-18T20:50:26+00:00",
       "score": 55
     },
     {
@@ -580,16 +670,6 @@
       "kind": "article",
       "date": "2026-12-18T20:48:26+00:00",
       "score": 48
-    },
-    {
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "description": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 383 # Comments: 110",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-18T19:57:18+00:00",
-      "score": 55
     },
     {
       "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
@@ -662,16 +742,6 @@
       "score": 45
     },
     {
-      "title": "Anna's Archive Torrent Swarm Triage",
-      "url": "https://project-elyx.github.io/ATor/",
-      "description": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1371 # Comments: 356",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-18T18:06:01+00:00",
-      "score": 55
-    },
-    {
       "title": "Same steel, different results: What makes hydrogen tests reliable",
       "url": "https://techxplore.com/news/2026-12-steel-results-hydrogen-reliable.html",
       "description": "Hydrogen can damage steels and cause cracks, which poses a risk to pipelines and storage vessels. However, how severe this damage turns out to be in laboratory tests also depends on how the test specimen is produced. Researchers at Germany's Federal Institute for Materials Resear",
@@ -712,16 +782,6 @@
       "score": 51
     },
     {
-      "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "description": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 776 # Comments: 630",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-18T16:33:12+00:00",
-      "score": 55
-    },
-    {
       "title": "Where should a robot keep its eyes? A smarter way to place LiDAR sensors",
       "url": "https://techxplore.com/news/2026-12-robot-eyes-smarter-lidar-sensors.html",
       "description": "A pavement-cleaning robot shares its workspace with pedestrians, cyclists, curbs and lampposts. To avoid them, many such robots use light detection and ranging (LiDAR), which sweeps laser pulses across their surroundings to measure distance. On a large robot, a single LiDAR senso",
@@ -730,16 +790,6 @@
       "kind": "article",
       "date": "2026-12-18T16:20:08+00:00",
       "score": 48
-    },
-    {
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "description": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 755 # Comments: 418",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-18T16:15:01+00:00",
-      "score": 55
     },
     {
       "title": "OpenAI adds live video chat to ChatGPT",
@@ -932,26 +982,6 @@
       "score": 51
     },
     {
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "description": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "source": "TechCrunch",
-      "category": "Hardware",
-      "kind": "article",
-      "date": "2026-12-17T19:55:41+00:00",
-      "score": 54
-    },
-    {
-      "title": "Small pipes could be a big business — if Autofac can automate it",
-      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "description": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportun",
-      "source": "TechCrunch",
-      "category": "Industry",
-      "kind": "article",
-      "date": "2026-12-17T19:30:32+00:00",
-      "score": 45
-    },
-    {
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "description": "",
@@ -960,26 +990,6 @@
       "kind": "article",
       "date": "2026-12-17T19:24:18+00:00",
       "score": 58
-    },
-    {
-      "title": "Google Finance lands on iPhone with a dedicated iOS app",
-      "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
-      "description": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
-      "source": "TechCrunch",
-      "category": "Industry",
-      "kind": "article",
-      "date": "2026-12-17T19:01:29+00:00",
-      "score": 48
-    },
-    {
-      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "description": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "kind": "article",
-      "date": "2026-12-17T18:29:37+00:00",
-      "score": 61
     },
     {
       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
@@ -1320,16 +1330,6 @@
       "kind": "article",
       "date": "2026-11-27T14:00:01+00:00",
       "score": 48
-    },
-    {
-      "title": "How Engineers Designed a Mission to One of Jupiter’s Icy Moons",
-      "url": "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl",
-      "description": "On 3 December 2026, a 30.5-meter-wide space probe will slingshot past Earth, picking up the speed it needs to reach Jupiter in 2030. The Europa Clipper is designed to investigate Jupiter’s enigmatic moon Europa and look for places that could support life in the ocean beneath the ",
-      "source": "IEEE Spectrum",
-      "category": "Hardware",
-      "kind": "article",
-      "date": "2026-11-26T14:00:02+00:00",
-      "score": 45
     }
   ]
 }
