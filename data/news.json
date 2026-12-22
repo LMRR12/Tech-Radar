@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:41:20.620469+00:00",
+  "generated_at": "2026-12-22T10:17:38.673247+00:00",
   "items": [
     {
       "title": "debpalash / VoiceStudio",
@@ -8,7 +8,7 @@
       "source": "GitHub Trending",
       "category": "Open Source",
       "kind": "repository",
-      "date": "2026-12-22T02:41:19.194919+00:00",
+      "date": "2026-12-22T10:17:35.314315+00:00",
       "score": 55
     },
     {
@@ -18,7 +18,7 @@
       "source": "GitHub Trending",
       "category": "AI",
       "kind": "repository",
-      "date": "2026-12-22T02:41:19.194900+00:00",
+      "date": "2026-12-22T10:17:35.314290+00:00",
       "score": 58
     },
     {
@@ -28,7 +28,7 @@
       "source": "GitHub Trending",
       "category": "Open Source",
       "kind": "repository",
-      "date": "2026-12-22T02:41:19.194886+00:00",
+      "date": "2026-12-22T10:17:35.314267+00:00",
       "score": 55
     },
     {
@@ -38,7 +38,7 @@
       "source": "GitHub Trending",
       "category": "Open Source",
       "kind": "repository",
-      "date": "2026-12-22T02:41:19.194871+00:00",
+      "date": "2026-12-22T10:17:35.314249+00:00",
       "score": 55
     },
     {
@@ -48,7 +48,7 @@
       "source": "GitHub Trending",
       "category": "AI",
       "kind": "repository",
-      "date": "2026-12-22T02:41:19.194849+00:00",
+      "date": "2026-12-22T10:17:35.314226+00:00",
       "score": 58
     },
     {
@@ -58,7 +58,7 @@
       "source": "GitHub Trending",
       "category": "Research",
       "kind": "repository",
-      "date": "2026-12-22T02:41:19.194822+00:00",
+      "date": "2026-12-22T10:17:35.314191+00:00",
       "score": 61
     },
     {
@@ -68,7 +68,7 @@
       "source": "GitHub Trending",
       "category": "AI",
       "kind": "repository",
-      "date": "2026-12-22T02:41:19.194805+00:00",
+      "date": "2026-12-22T10:17:35.314170+00:00",
       "score": 58
     },
     {
@@ -78,7 +78,7 @@
       "source": "GitHub Trending",
       "category": "Open Source",
       "kind": "repository",
-      "date": "2026-12-22T02:41:19.194770+00:00",
+      "date": "2026-12-22T10:17:35.314126+00:00",
       "score": 55
     },
     {
@@ -88,7 +88,7 @@
       "source": "GitHub Trending",
       "category": "Open Source",
       "kind": "repository",
-      "date": "2026-12-22T02:41:19.194755+00:00",
+      "date": "2026-12-22T10:17:35.314106+00:00",
       "score": 55
     },
     {
@@ -98,7 +98,7 @@
       "source": "GitHub Trending",
       "category": "Open Source",
       "kind": "repository",
-      "date": "2026-12-22T02:41:19.194739+00:00",
+      "date": "2026-12-22T10:17:35.314086+00:00",
       "score": 55
     },
     {
@@ -108,7 +108,7 @@
       "source": "GitHub Trending",
       "category": "Open Source",
       "kind": "repository",
-      "date": "2026-12-22T02:41:19.194722+00:00",
+      "date": "2026-12-22T10:17:35.314065+00:00",
       "score": 55
     },
     {
@@ -118,7 +118,7 @@
       "source": "GitHub Trending",
       "category": "AI",
       "kind": "repository",
-      "date": "2026-12-22T02:41:19.194702+00:00",
+      "date": "2026-12-22T10:17:35.314040+00:00",
       "score": 58
     },
     {
@@ -128,23 +128,343 @@
       "source": "GitHub Trending",
       "category": "Industry",
       "kind": "repository",
-      "date": "2026-12-22T02:41:19.194653+00:00",
+      "date": "2026-12-22T10:17:35.313987+00:00",
       "score": 58
     },
     {
-      "title": "Show HN: Map of Wikipedia articles mentioning a New York City address",
-      "url": "https://nycwikipedia.greg.technology/",
-      "description": "Article URL: https://nycwikipedia.greg.technology/ Comments URL: https://news.ycombinator.com/item?id=51000854 Points: 1 # Comments: 0",
+      "title": "Show HN: Recovering your data from an undocumented file format using only vizbin",
+      "url": "https://github.com/scottvr/vizbin",
+      "description": "The 0.7.0 release is now on PyPi so `pip install vizbin` will get you a working copy of vizbin. The code and documentation is on github where linked above. The new features are exercised via a walk-through of a real blind recovery of the data inside an obsolete, proprietary, opaq",
       "source": "Hacker News / Show",
       "category": "Open Source",
       "kind": "article",
-      "date": "2026-12-22T02:19:17+00:00",
+      "date": "2026-12-22T09:53:39+00:00",
       "score": 45
+    },
+    {
+      "title": "Show HN: A 12MB TTS, more natural than kokoro",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "description": "We shrunk our Phonon 31m TTS by more than 5x leading to a 12MB checkpoint that remains much more natural than kokoro (1508 ELO vs 1445 on human eval). We also trained 15MB and 22MB checkpoints that support full voice cloning. Comments URL: https://news.ycombinator.com/item?id=510",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-22T09:53:00+00:00",
+      "score": 45
+    },
+    {
+      "title": "Show HN: Dirigo - A fast and small Clojure HTTP request router engine",
+      "url": "https://www.alexvear.com/blog/dirigo/",
+      "description": "Article URL: https://www.alexvear.com/blog/dirigo/ Comments URL: https://news.ycombinator.com/item?id=51004213 Points: 1 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-22T09:52:05+00:00",
+      "score": 45
+    },
+    {
+      "title": "Show HN: Open-Source FinOps Calculators (S3, Datadog/SigNoz, LLMs, AWS, UPI)",
+      "url": "https://github.com/Deepgarg1/finops-calculators",
+      "description": "Article URL: https://github.com/Deepgarg1/finops-calculators Comments URL: https://news.ycombinator.com/item?id=51004066 Points: 1 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "AI",
+      "kind": "article",
+      "date": "2026-12-22T09:37:51+00:00",
+      "score": 48
+    },
+    {
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "description": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 60 # Comments: 25",
+      "source": "Hacker News",
+      "category": "AI",
+      "kind": "article",
+      "date": "2026-12-22T09:36:14+00:00",
+      "score": 58
+    },
+    {
+      "title": "Show HN: Celpix – Local-only browser sprite sheet tools and FNF XML converter",
+      "url": "https://celpix.app/",
+      "description": "Article URL: https://celpix.app/ Comments URL: https://news.ycombinator.com/item?id=51003938 Points: 1 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-22T09:24:26+00:00",
+      "score": 48
+    },
+    {
+      "title": "Show HN: Overheard – Free, open-source meeting recorder for Mac",
+      "url": "https://github.com/anonbeat1/overheard",
+      "description": "Article URL: https://github.com/anonbeat1/overheard Comments URL: https://news.ycombinator.com/item?id=51003878 Points: 1 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-22T09:16:30+00:00",
+      "score": 45
+    },
+    {
+      "title": "Show HN: Kinged – Turkish Dama Online",
+      "url": "https://kinged.jointops.dev/",
+      "description": "Kinged is a browser-based Turkish Dama game, with single-player and online multiplayer. Comments URL: https://news.ycombinator.com/item?id=51003682 Points: 1 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-22T08:57:14+00:00",
+      "score": 45
+    },
+    {
+      "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
+      "url": "https://news.ycombinator.com/item?id=51003559",
+      "description": "Six years ago I started building the SVG editor I always wanted to have, as a side project. It turned into a journey down the surprisingly deep rabbit hole of 2D vector graphics. The first version is finally done, at probably the worst time ever to release a software tool. AI hel",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-22T08:44:37+00:00",
+      "score": 55
+    },
+    {
+      "title": "OpenAI offers some partners advanced AI models unavailable to public",
+      "url": "https://techxplore.com/news/2026-12-openai-partners-advanced-ai-unavailable.html",
+      "description": "OpenAI announced on Monday a new program called Voyager that gives select partners access to artificial intelligence (AI) models that are more advanced than what it offers publicly to customers.",
+      "source": "Tech Xplore",
+      "category": "AI",
+      "kind": "article",
+      "date": "2026-12-22T08:30:01+00:00",
+      "score": 51
+    },
+    {
+      "title": "Show HN: I measure your true real-time concurrency and compute calibration",
+      "url": "https://console.scaledynamics.com/playground",
+      "description": "Normally, you would size your Web Worker pools, WebAssembly threads, or local AI workloads using navigator.hardwareConcurrency. I found out that it's wrong 2/3 of the times. In the last few months, I have been working on my engine that measures true CPU and thread capacity across",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-22T08:12:14+00:00",
+      "score": 45
+    },
+    {
+      "title": "Show HN: Keyvalstore – A simple HTTP based key-value store",
+      "url": "https://keyvalstore.com/",
+      "description": "Every once in a while I write a small script or build a web app that needs to remember something. Like a price tracker that runs every hour and has to remember the lowest price. Deploying that to vercel meant I needed to get a full ass database to just store stuff. If the script ",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-22T07:59:38+00:00",
+      "score": 45
+    },
+    {
+      "title": "ASML Statement on Match Act",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "description": "Article URL: https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act Comments URL: https://news.ycombinator.com/item?id=51002999 Points: 94 # Comments: 70",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-22T07:36:41+00:00",
+      "score": 55
+    },
+    {
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "description": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 309 # Comments: 44",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-22T07:34:38+00:00",
+      "score": 55
+    },
+    {
+      "title": "Show HN: Bopbop – 14 satisfying browser toys with synthesized sound",
+      "url": "https://www.bopbop.toys/",
+      "description": "I don't know why, but I've always wanted a website just for decompression. So I made a bopbop.toys Comments URL: https://news.ycombinator.com/item?id=51002934 Points: 1 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-22T07:26:34+00:00",
+      "score": 48
+    },
+    {
+      "title": "Anthropic updates Claude's rules to better police AI",
+      "url": "https://techxplore.com/news/2026-12-anthropic-claude-police-ai.html",
+      "description": "Anthropic updated the so-called \"constitution\" governing its artificial intelligence (AI) models in order to better regulate actions taken by agents when they work in groups.",
+      "source": "Tech Xplore",
+      "category": "AI",
+      "kind": "article",
+      "date": "2026-12-22T07:24:31+00:00",
+      "score": 48
+    },
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "description": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What ha",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-22T07:21:28+00:00",
+      "score": 55
+    },
+    {
+      "title": "Show HN: ExplainLab – Browser PostgreSQL 17 and DuckDB-WASM SQL Tuning Workbench",
+      "url": "https://explainlab.dovafy.com/",
+      "description": "Article URL: https://explainlab.dovafy.com/ Comments URL: https://news.ycombinator.com/item?id=51002812 Points: 1 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-22T07:08:26+00:00",
+      "score": 51
+    },
+    {
+      "title": "Show HN: Rattle-guard, a static checker for catching weak specs in Rattle code",
+      "url": "https://github.com/Krshs90/rattle-guard",
+      "description": "Article URL: https://github.com/Krshs90/rattle-guard Comments URL: https://news.ycombinator.com/item?id=51002573 Points: 2 # Comments: 2",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-22T06:30:17+00:00",
+      "score": 45
+    },
+    {
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "description": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442 Points: 588 # Comments: 149",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-22T06:05:14+00:00",
+      "score": 55
+    },
+    {
+      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+      "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+      "description": "Article URL: https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks Comments URL: https://news.ycombinator.com/item?id=51002321 Points: 62 # Comments: 18",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-22T05:48:35+00:00",
+      "score": 55
+    },
+    {
+      "title": "Show HN: Spindle – A turntable wallpaper for macOS, written in Rust",
+      "url": "https://github.com/svviitzerland/spindle",
+      "description": "Article URL: https://github.com/svviitzerland/spindle Comments URL: https://news.ycombinator.com/item?id=51002312 Points: 4 # Comments: 3",
+      "source": "Hacker News / Show",
+      "category": "Research",
+      "kind": "article",
+      "date": "2026-12-22T05:47:37+00:00",
+      "score": 48
+    },
+    {
+      "title": "Show HN: Looking back at 17 years of HN predictions",
+      "url": "https://eagleclaw0075.github.io/hn-oracle/",
+      "description": "Article URL: https://eagleclaw0075.github.io/hn-oracle/ Comments URL: https://news.ycombinator.com/item?id=51002044 Points: 3 # Comments: 1",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-22T05:09:12+00:00",
+      "score": 45
+    },
+    {
+      "title": "Radiance Sweeping – Building Real-Time Global Illumination",
+      "url": "https://jason.today/radiance-sweeping-post",
+      "description": "Article URL: https://jason.today/radiance-sweeping-post Comments URL: https://news.ycombinator.com/item?id=51001954 Points: 42 # Comments: 6",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-22T04:53:09+00:00",
+      "score": 55
+    },
+    {
+      "title": "Show HN: I checked 500 US brand websites for a way to reach a human",
+      "url": "https://github.com/inoion/Human-Reach-500",
+      "description": "Article URL: https://github.com/inoion/Human-Reach-500 Comments URL: https://news.ycombinator.com/item?id=51001953 Points: 5 # Comments: 1",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-22T04:53:01+00:00",
+      "score": 45
+    },
+    {
+      "title": "Show HN: Canvonce – one shared canvas where every stroke is recorded",
+      "url": "https://canvonce.com/?from=hn",
+      "description": "Article URL: https://canvonce.com/?from=hn Comments URL: https://news.ycombinator.com/item?id=51001808 Points: 1 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-22T04:27:10+00:00",
+      "score": 45
+    },
+    {
+      "title": "Show HN: SutraDB – Embedded Rust hybrid vector/BM25 DB (0.38ms filtered)",
+      "url": "https://news.ycombinator.com/item?id=51001806",
+      "description": "Comments URL: https://news.ycombinator.com/item?id=51001806 Points: 2 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "Open Source",
+      "kind": "article",
+      "date": "2026-12-22T04:26:50+00:00",
+      "score": 45
+    },
+    {
+      "title": "Show HN: Ursa Agent – a free task scheduler for Windows",
+      "url": "https://confound-it.com/ursa",
+      "description": "I built Ursa Agent, a free (not open source) task scheduler for Windows. It performs basic task automation functions, while providing extra features to make these kinds of automations less of a hassle. I've managed automated tasks on Windows via Windows Task Scheduler for decades",
+      "source": "Hacker News / Show",
+      "category": "AI",
+      "kind": "article",
+      "date": "2026-12-22T04:20:25+00:00",
+      "score": 48
+    },
+    {
+      "title": "Show HN: I built a browser viewer for Microsoft Project (.mpp) files",
+      "url": "https://mppview.com/",
+      "description": "Article URL: https://mppview.com/ Comments URL: https://news.ycombinator.com/item?id=51001571 Points: 2 # Comments: 0",
+      "source": "Hacker News / Show",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-22T03:53:11+00:00",
+      "score": 51
+    },
+    {
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "description": "Article URL: https://github.com/day50-dev/unrefuse Comments URL: https://news.ycombinator.com/item?id=51001491 Points: 77 # Comments: 7",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-22T03:39:25+00:00",
+      "score": 55
+    },
+    {
+      "title": "A map of almost 40k places in the US that have been renamed",
+      "url": "https://www.beautifulpublicdata.com/places-renamed/",
+      "description": "Article URL: https://www.beautifulpublicdata.com/places-renamed/ Comments URL: https://news.ycombinator.com/item?id=51001011 Points: 21 # Comments: 9",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-22T02:39:45+00:00",
+      "score": 55
+    },
+    {
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "description": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 440 # Comments: 66",
+      "source": "Hacker News",
+      "category": "Research",
+      "kind": "article",
+      "date": "2026-12-22T02:25:42+00:00",
+      "score": 58
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "description": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 679 # Comments: 279",
+      "source": "Hacker News",
+      "category": "Software",
+      "kind": "article",
+      "date": "2026-12-22T02:18:16+00:00",
+      "score": 55
     },
     {
       "title": "Kimi K3.2 Flash",
       "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "description": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 39 # Comments: 5",
+      "description": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 604 # Comments: 117",
       "source": "Hacker News",
       "category": "Software",
       "kind": "article",
@@ -152,29 +472,9 @@
       "score": 55
     },
     {
-      "title": "Show HN: 3D Time Zones",
-      "url": "https://3dtz.world/",
-      "description": "Article URL: https://3dtz.world/ Comments URL: https://news.ycombinator.com/item?id=51000396 Points: 2 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-22T01:28:47+00:00",
-      "score": 45
-    },
-    {
-      "title": "Show HN: Beachcomb – a feed of independent web pages",
-      "url": "https://beachcomb.org/discover",
-      "description": "Article URL: https://beachcomb.org/discover Comments URL: https://news.ycombinator.com/item?id=51000061 Points: 3 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-22T00:51:48+00:00",
-      "score": 45
-    },
-    {
       "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
       "url": "https://mesmer.tools/free-tools/tts-generator",
-      "description": "Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 16 # Comments: 8",
+      "description": "Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 163 # Comments: 35",
       "source": "Hacker News",
       "category": "Software",
       "kind": "article",
@@ -182,39 +482,9 @@
       "score": 55
     },
     {
-      "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
-      "url": "https://ai-arena.dev",
-      "description": "Article URL: https://ai-arena.dev Comments URL: https://news.ycombinator.com/item?id=50999939 Points: 4 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "AI",
-      "kind": "article",
-      "date": "2026-12-22T00:41:18+00:00",
-      "score": 51
-    },
-    {
-      "title": "Show HN: A directory of daily browser games, with submissions reviewed in 24h",
-      "url": "https://goarcade.games/daily-games/",
-      "description": "Article URL: https://goarcade.games/daily-games/ Comments URL: https://news.ycombinator.com/item?id=50999724 Points: 3 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-22T00:18:41+00:00",
-      "score": 51
-    },
-    {
-      "title": "Show HN: The Last Token (GPT-6.3 Astra Ultra) [video]",
-      "url": "https://www.youtube.com/watch?v=2ErFHrJO0-c",
-      "description": "Article URL: https://www.youtube.com/watch?v=2ErFHrJO0-c Comments URL: https://news.ycombinator.com/item?id=50999705 Points: 1 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-22T00:16:33+00:00",
-      "score": 45
-    },
-    {
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "description": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 101 # Comments: 21",
+      "description": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 459 # Comments: 72",
       "source": "Hacker News",
       "category": "Software",
       "kind": "article",
@@ -222,29 +492,9 @@
       "score": 55
     },
     {
-      "title": "Show HN: Patch Today – Daily CVE Triage (CISA KEV, EPSS, Exploit Signals)",
-      "url": "https://patchtoday.dev/",
-      "description": "Article URL: https://patchtoday.dev/ Comments URL: https://news.ycombinator.com/item?id=50999613 Points: 2 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "AI",
-      "kind": "article",
-      "date": "2026-12-22T00:08:05+00:00",
-      "score": 48
-    },
-    {
-      "title": "Show HN: A Pokemon Gameplay Simulator",
-      "url": "https://eskibars.github.io/visualizations/retro/pokemon.html",
-      "description": "I've been very much into making something like new creations of \"screensavers.\" They have no real purpose except to leave on a screen. They're all single-page and mostly vibe coded, but I've enjoyed leaving them up on the family TV. We have an elf on the shelf that's doing mischi",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-22T00:02:46+00:00",
-      "score": 45
-    },
-    {
       "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
       "url": "https://twitter.com/littmath/status/2135122318204526837",
-      "description": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 110 # Comments: 21",
+      "description": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 556 # Comments: 108",
       "source": "Hacker News",
       "category": "Research",
       "kind": "article",
@@ -252,29 +502,9 @@
       "score": 61
     },
     {
-      "title": "Show HN: Pi-walk-in-the-park (solves Gemma4 edit/write anchor issues)",
-      "url": "https://github.com/smk2016-867548/pi-walk-in-the-park",
-      "description": "A very simple extension to solve edit/write path, etc. problems with Gemma4 on Pi, until the release of Gemma5 this spring. Gemma4 is still probably the best non-coding local model, even in December 2026. Comments URL: https://news.ycombinator.com/item?id=50999462 Points: 1 # Com",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-21T23:55:37+00:00",
-      "score": 45
-    },
-    {
-      "title": "Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm",
-      "url": "https://github.com/lordamdal/davinci3d",
-      "description": "Article URL: https://github.com/lordamdal/davinci3d Comments URL: https://news.ycombinator.com/item?id=50999395 Points: 2 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "AI",
-      "kind": "article",
-      "date": "2026-12-21T23:49:54+00:00",
-      "score": 51
-    },
-    {
-      "title": "Apple Container",
+      "title": "Apple Container (2025)",
       "url": "https://github.com/apple/container",
-      "description": "Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 121 # Comments: 17",
+      "description": "Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 216 # Comments: 45",
       "source": "Hacker News",
       "category": "Industry",
       "kind": "article",
@@ -282,134 +512,14 @@
       "score": 61
     },
     {
-      "title": "Opus 5.6 can't write a tokenizer",
+      "title": "\"I can't give you that tokenizer\"",
       "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "description": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 848 # Comments: 288",
+      "description": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 2071 # Comments: 596",
       "source": "Hacker News",
       "category": "Software",
       "kind": "article",
       "date": "2026-12-21T23:34:20+00:00",
       "score": 55
-    },
-    {
-      "title": "Show HN: Anticapitalism Christmas – $0 mystery gifts under a growing tree",
-      "url": "https://anticapitalism.christmas/en",
-      "description": "Article URL: https://anticapitalism.christmas/en Comments URL: https://news.ycombinator.com/item?id=50999110 Points: 1 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-21T23:24:51+00:00",
-      "score": 48
-    },
-    {
-      "title": "Show HN: I built Taper, a parametric 3D modeling engine and language for agents",
-      "url": "https://github.com/kaitoi-labs/taper",
-      "description": "Article URL: https://github.com/kaitoi-labs/taper Comments URL: https://news.ycombinator.com/item?id=50998912 Points: 1 # Comments: 1",
-      "source": "Hacker News / Show",
-      "category": "AI",
-      "kind": "article",
-      "date": "2026-12-21T23:06:09+00:00",
-      "score": 51
-    },
-    {
-      "title": "Show HN: Rashomon – Autosteer for Claude Code",
-      "url": "https://github.com/altrace-dev-role/rashomon",
-      "description": "Article URL: https://github.com/altrace-dev-role/rashomon Comments URL: https://news.ycombinator.com/item?id=50998827 Points: 1 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-21T22:58:57+00:00",
-      "score": 45
-    },
-    {
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "url": "https://iacr.org/policy/ai_statement.html",
-      "description": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 43 # Comments: 10",
-      "source": "Hacker News",
-      "category": "Research",
-      "kind": "article",
-      "date": "2026-12-21T22:56:11+00:00",
-      "score": 61
-    },
-    {
-      "title": "Show HN: STVN 2.0.1 – Strongly Typed Value Notation (isomorphic text/binary)",
-      "url": "https://stvnadore.org/",
-      "description": "Article URL: https://stvnadore.org/ Comments URL: https://news.ycombinator.com/item?id=50998788 Points: 1 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-21T22:55:33+00:00",
-      "score": 45
-    },
-    {
-      "title": "Show HN: BLogic MCU – our open-source RISC-V microcontroller",
-      "url": "https://github.com/BLogic-Microelectronic/BLogic-MCU",
-      "description": "Hi HN, we're two engineering students. We built this chip for TEKNOFEST 2026, a national chip design competition in Turkiye, and open-sourced it afterwards. It's a CV32E40P RISC-V core with the usual peripherals, JTAG debug, and a small accelerator for the TFLite Micro Speech mod",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-21T22:54:55+00:00",
-      "score": 45
-    },
-    {
-      "title": "Show HN: OpenLeads the new open-source Apollo alternative, no API keys",
-      "url": "https://github.com/Samyrrrrrr990/openleads",
-      "description": "Hey you! Are you tired of paying $70 a month just to get some emails, and then none of the leads convert? Well, I was too. So I started building OpenLeads in June. You give it your website. It tells you who would buy from you, then goes and finds their emails. It also tells you w",
-      "source": "Hacker News / Show",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-21T22:52:55+00:00",
-      "score": 48
-    },
-    {
-      "title": "Show HN: Shoji – share your whole macOS screen with chosen apps invisible",
-      "url": "https://github.com/anton-kirilchuk/shoji",
-      "description": "Article URL: https://github.com/anton-kirilchuk/shoji Comments URL: https://news.ycombinator.com/item?id=50998452 Points: 1 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-21T22:22:40+00:00",
-      "score": 45
-    },
-    {
-      "title": "The unreasonable effectiveness of affine transformations",
-      "url": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
-      "description": "Article URL: https://liorpachter.wordpress.com/2026/12/21/affine-transformations/ Comments URL: https://news.ycombinator.com/item?id=50998337 Points: 40 # Comments: 9",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-21T22:14:26+00:00",
-      "score": 55
-    },
-    {
-      "title": "Show HN: Agent-Minecraft, CLI to control Minecraft",
-      "url": "https://github.com/n1ckoates/agent-minecraft",
-      "description": "Recently, I was using AI to build a Minecraft minigame for me and my friends to play. My agent couldn't easily test its own work though, so whenever a bug only showed up in-game, or it needed to preview how something looked, it deferred to me. I knew this was already a solved pro",
-      "source": "Hacker News / Show",
-      "category": "AI",
-      "kind": "article",
-      "date": "2026-12-21T22:10:15+00:00",
-      "score": 48
-    },
-    {
-      "title": "Show HN: The 2050 Capsule",
-      "url": "https://the2050capsule.com/map",
-      "description": "Article URL: https://the2050capsule.com/map Comments URL: https://news.ycombinator.com/item?id=50998255 Points: 1 # Comments: 0",
-      "source": "Hacker News / Show",
-      "category": "Open Source",
-      "kind": "article",
-      "date": "2026-12-21T22:08:51+00:00",
-      "score": 45
-    },
-    {
-      "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
-      "description": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months Comments URL: https://news.ycombinator.com",
-      "source": "Hacker News",
-      "category": "Industry",
-      "kind": "article",
-      "date": "2026-12-21T22:00:36+00:00",
-      "score": 58
     },
     {
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
@@ -462,46 +572,6 @@
       "score": 45
     },
     {
-      "title": "Starship Flight 16",
-      "url": "https://www.spacex.com/launches/starship-flight-16",
-      "description": "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news.ycombinator.com/item?id=50997451 Points: 225 # Comments: 99",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-21T21:10:34+00:00",
-      "score": 55
-    },
-    {
-      "title": "macOS Golden Gate 27.3.1 Released",
-      "url": "https://support.apple.com/en-us/150285",
-      "description": "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 114 # Comments: 65",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-21T20:56:46+00:00",
-      "score": 65
-    },
-    {
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "url": "https://www.jonat.li/writing/share-your-traces",
-      "description": "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 664 # Comments: 145",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-21T20:45:25+00:00",
-      "score": 55
-    },
-    {
-      "title": "GNM – Google's new open-source 3D digital human head engine",
-      "url": "https://google.github.io/GNM/",
-      "description": "Article URL: https://google.github.io/GNM/ Comments URL: https://news.ycombinator.com/item?id=50997015 Points: 70 # Comments: 12",
-      "source": "Hacker News",
-      "category": "Industry",
-      "kind": "article",
-      "date": "2026-12-21T20:41:55+00:00",
-      "score": 58
-    },
-    {
       "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
       "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
       "description": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
@@ -534,7 +604,7 @@
     {
       "title": "Upload your agent logs to accelerate open-source LLM research",
       "url": "https://commontraces.org/",
-      "description": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 465 # Comments: 52",
+      "description": "See also https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 750 # Comments: 249",
       "source": "Hacker News",
       "category": "AI",
       "kind": "article",
@@ -544,7 +614,7 @@
     {
       "title": "Opus 5.6 and Sonnet 5.6",
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "description": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 998 # Comments: 1161",
+      "description": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 1181 # Comments: 1279",
       "source": "Hacker News",
       "category": "Software",
       "kind": "article",
@@ -574,7 +644,7 @@
     {
       "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
       "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "description": "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ Comments URL: https://news.ycombinator.com/item?id=50995231 Points: 124 # Comments: 80",
+      "description": "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ Comments URL: https://news.ycombinator.com/item?id=50995231 Points: 177 # Comments: 108",
       "source": "Hacker News",
       "category": "Industry",
       "kind": "article",
@@ -622,26 +692,6 @@
       "score": 45
     },
     {
-      "title": "Git 2.98",
-      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-      "description": "https://lwn.net/Articles/1115628/ Comments URL: https://news.ycombinator.com/item?id=50994523 Points: 124 # Comments: 39",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-21T18:24:44+00:00",
-      "score": 55
-    },
-    {
-      "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
-      "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
-      "description": "Article URL: https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford Comments URL: https://news.ycombinator.com/item?id=50994499 Points: 110 # Comments: 44",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-21T18:23:27+00:00",
-      "score": 55
-    },
-    {
       "title": "Targeted microwave heating could speed up CO₂ capture material reuse",
       "url": "https://techxplore.com/news/2026-12-microwave-capture-material-reuse.html",
       "description": "Capturing and storing carbon dioxide (CO₂) from the atmosphere and industrial exhaust is becoming an essential tool in the fight against the climate crisis. Many materials are viable candidates for CO₂ capture, but one bottleneck is releasing the CO₂ efficiently so the material c",
@@ -682,16 +732,6 @@
       "score": 61
     },
     {
-      "title": "Google Antigravity on Android and iOS",
-      "url": "https://antigravity.google/blog/antigravity-mobile/",
-      "description": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 384 # Comments: 134",
-      "source": "Hacker News",
-      "category": "Industry",
-      "kind": "article",
-      "date": "2026-12-21T17:48:14+00:00",
-      "score": 58
-    },
-    {
       "title": "Proton takes on Google Translate with a privacy-focused translation service",
       "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
       "description": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
@@ -710,16 +750,6 @@
       "kind": "article",
       "date": "2026-12-21T17:08:49+00:00",
       "score": 58
-    },
-    {
-      "title": "Pi Roam",
-      "url": "https://pi.dev/roam",
-      "description": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 711 # Comments: 209",
-      "source": "Hacker News",
-      "category": "Software",
-      "kind": "article",
-      "date": "2026-12-21T17:05:56+00:00",
-      "score": 55
     },
     {
       "title": "Earendil releases Pi Roam, an open source agentic operating system",
@@ -900,426 +930,6 @@
       "kind": "article",
       "date": "2026-12-21T10:00:13+00:00",
       "score": 54
-    },
-    {
-      "title": "AI-powered hacking kits supercharge cybercriminals",
-      "url": "https://techxplore.com/news/2026-12-ai-powered-hacking-kits-supercharge.html",
-      "description": "Little-known AI-powered tools originally designed to help cybersecurity professionals test and defend their systems have been co-opted by hackers to supercharge their attacks on institutions worldwide.",
-      "source": "Tech Xplore",
-      "category": "AI",
-      "kind": "article",
-      "date": "2026-12-21T10:00:06+00:00",
-      "score": 48
-    },
-    {
-      "title": "Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defense",
-      "url": "https://techxplore.com/news/2026-12-microsoft-ceo-satya-nadella-aim.html",
-      "description": "Heightened concern about cybersecurity and how artificial intelligence is being used to exploit technological vulnerabilities has Microsoft CEO Satya Nadella questioning the cybersecurity research priorities of leading AI labs and how they price cyber defense applications.",
-      "source": "Tech Xplore",
-      "category": "Industry",
-      "kind": "article",
-      "date": "2026-12-21T09:18:55+00:00",
-      "score": 51
-    },
-    {
-      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
-      "url": "https://arxiv.org/abs/2612.29581",
-      "description": "Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly in new contexts if competin",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
-      "url": "https://arxiv.org/abs/2612.29645",
-      "description": "Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that anyone may have written, so the central security q",
-      "source": "arXiv AI",
-      "category": "Industry",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 54
-    },
-    {
-      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
-      "url": "https://arxiv.org/abs/2612.29654",
-      "description": "Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer ",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
-      "url": "https://arxiv.org/abs/2612.29685",
-      "description": "Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models spanning 20 model families from ",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
-      "url": "https://arxiv.org/abs/2612.29693",
-      "description": "Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID layers, imposing quantization",
-      "source": "arXiv AI",
-      "category": "Research",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 45
-    },
-    {
-      "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
-      "url": "https://arxiv.org/abs/2612.29697",
-      "description": "In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive perception. We test whether such a model transfers to l",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "Encoding Move Recommendations using Hanabi Hints",
-      "url": "https://arxiv.org/abs/2612.29698",
-      "description": "Hanabi allows only rank and color hints. However, the choice among legitimate hints can carry a conventional message. We generalize Cox et al. (2015)'s Recommendation Strategy from 5-player only to 3-, 4-, and 5- player games without permitting non-official zero-card hints. Acros",
-      "source": "arXiv AI",
-      "category": "Research",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 45
-    },
-    {
-      "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
-      "url": "https://arxiv.org/abs/2612.29743",
-      "description": "Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environmental conditions and independently measured quality responses. We present and evaluate a history-conditioned firmness-predictio",
-      "source": "arXiv AI",
-      "category": "Industry",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 51
-    },
-    {
-      "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
-      "url": "https://arxiv.org/abs/2612.29747",
-      "description": "Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated in low-rank weight updates, which raises a natural question: can we ",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
-      "url": "https://arxiv.org/abs/2612.29759",
-      "description": "Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop. We introduce Probability-Guided Reasoning(PGR), a paradigm that steers test-time compute using two intermediate probabili",
-      "source": "arXiv AI",
-      "category": "Research",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 45
-    },
-    {
-      "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
-      "url": "https://arxiv.org/abs/2612.29776",
-      "description": "To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is whether the gate should see the agent's explanatio",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 54
-    },
-    {
-      "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
-      "url": "https://arxiv.org/abs/2612.29781",
-      "description": "Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (7",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 51
-    },
-    {
-      "title": "Cut Generation with Large Language Models and Formal Verification",
-      "url": "https://arxiv.org/abs/2612.29783",
-      "description": "Cutting planes are an important component of modern mixed integer programming solvers. However, developing a new cut family traditionally requires substantial effort from optimisation experts to prove its validity and design an effective separation algorithm. In this paper, we de",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code",
-      "url": "https://arxiv.org/abs/2612.29805",
-      "description": "Schools may use a detector to flag writing as AI-generated. Text watermarks promise that honest writing is almost never flagged. We audit seven shipped decision rules from four public sources on text written before AI chatbots: U.S. school essays by English learners and their cla",
-      "source": "arXiv AI",
-      "category": "Research",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 55
-    },
-    {
-      "title": "DuoGate: Action and Context Control for Reliable Language Agents",
-      "url": "https://arxiv.org/abs/2612.29806",
-      "description": "LLM agents can report success without executing the actions a task requires. When runtime checks correct such failures, their explanations provide learning signals beyond the final task outcome. Using this feedback effectively requires deciding when an interaction warrants learni",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "Confidence Coordination: Adaptive Decomposition and Execution of Long-Horizon Tasks",
-      "url": "https://arxiv.org/abs/2612.29807",
-      "description": "Large language models have made substantial progress in reasoning and task execution, but extending their capabilities to long-horizon operations requires careful problem decomposition and error control. Decomposition makes individual subproblems easier to solve but introduces ad",
-      "source": "arXiv AI",
-      "category": "Research",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 45
-    },
-    {
-      "title": "GEvol: Graph-Guided Benchmark Evolution for Terminal Agents",
-      "url": "https://arxiv.org/abs/2612.29820",
-      "description": "As terminal agents become increasingly capable, fixed benchmarks may become less effective at distinguishing their performance. Evolving existing tasks introduces new challenges while preserving their original goals and verifiers. However, task complexity depends not only on the ",
-      "source": "arXiv AI",
-      "category": "Research",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 51
-    },
-    {
-      "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
-      "url": "https://arxiv.org/abs/2612.29821",
-      "description": "A financial agent can produce a plausible portfolio and still be unsafe to sign. We audit two distinct failure modes on 16 synthetic household-allocation tasks: sensitivity to the evaluator's portfolio benchmark and deference to provided tool-like output. Relative to a declared o",
-      "source": "arXiv AI",
-      "category": "Research",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 51
-    },
-    {
-      "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
-      "url": "https://arxiv.org/abs/2612.29823",
-      "description": "Neurosymbolic AI brings together sound formal reasoning and fast neural-based machine learning to provide a methodology for AI design, development and deployment. Key advantages of this methodology are the principled design and formal verification of AI systems that can be safely",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 51
-    },
-    {
-      "title": "Physics-aligned finite maps: Recasting physics-constrained generation as next-state prediction",
-      "url": "https://arxiv.org/abs/2612.29840",
-      "description": "Physics-constrained generative modeling aims to generate realistic physical fields that are both distributionally accurate and physically consistent, with applications to inverse problems, conditional generation, and scientific simulation. Yet these two requirements can impose co",
-      "source": "arXiv AI",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
-      "url": "https://arxiv.org/abs/2612.29452",
-      "description": "Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smaller open-weight white-box model ",
-      "source": "arXiv ML",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control",
-      "url": "https://arxiv.org/abs/2612.29460",
-      "description": "Mixture-of-Experts (MoE) architectures have been empirically demonstrated to be an effective paradigm for scaling up deep neural network parameters in LLMs. But these gating mechanisms frequently suffer from expert collapse, redundant representations for continuous control tasks ",
-      "source": "arXiv ML",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 45
-    },
-    {
-      "title": "Reinforcement Learning for Adaptive Dispatch Timing and Order Consolidation in Drone Delivery Fleets",
-      "url": "https://arxiv.org/abs/2612.29461",
-      "description": "Immediate dispatch can shorten delivery times but limit opportunities to consolidate orders. We model dispatch as a partially observed, event-driven semi-Markov decision process. For each available drone, a hierarchical attention policy chooses whether to wait or dispatch and the",
-      "source": "arXiv ML",
-      "category": "Robotics",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "When Earlier Updates Change Later Ones: Interactions Among Stored Targets in Test-Time Training",
-      "url": "https://arxiv.org/abs/2612.29462",
-      "description": "Test-Time Training (TTT) fits fast parameters to token targets. We ask when the fast state is additive in the targets and when earlier targets alter later writes. With keys, step sizes, and query held fixed, the state is additive at every step size when the fast model's output is",
-      "source": "arXiv ML",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
-      "url": "https://arxiv.org/abs/2612.29482",
-      "description": "Generative deep learning methods have recently shown promising results in precipitation downscaling, particularly in their ability to reproduce extremes and fine-scale spatial structures. However, these methods typically require extensive hyperparameter optimization and substanti",
-      "source": "arXiv ML",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
-      "url": "https://arxiv.org/abs/2612.29491",
-      "description": "Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and ",
-      "source": "arXiv ML",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 51
-    },
-    {
-      "title": "TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly",
-      "url": "https://arxiv.org/abs/2612.29495",
-      "description": "Test-Time Scaling (TTS) improves large language models (LLMs) by allocating additional computation at inference time. However, existing work typically optimizes task-level compute allocation, such as using a single TTS graph across a task, overlooking substantial variation in per",
-      "source": "arXiv ML",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 45
-    },
-    {
-      "title": "Post-training World Models for Control",
-      "url": "https://arxiv.org/abs/2612.29520",
-      "description": "The premise of Joint Embedding Predictive Architecture World Models (JEPA WMs) is to enable planning by predicting dynamics in latent space. Yet JEPA WMs are never trained for planning itself, so prior works focusing on downstream performance rely on hand-engineered modifications",
-      "source": "arXiv ML",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 51
-    },
-    {
-      "title": "Time Series Foundation Models Can Be Effective Forecasters for Irregular Time Series",
-      "url": "https://arxiv.org/abs/2612.29573",
-      "description": "Time series foundation models (TSFMs) offer strong zero-shot forecasting across domains. Their ability to transfer without task-specific training makes them attractive for sparse irregular forecasting, yet they are typically applied to regularly sampled sequences. Inspired by tem",
-      "source": "arXiv ML",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models",
-      "url": "https://arxiv.org/abs/2612.29580",
-      "description": "Serving engines such as vLLM often store the recurrent state of hybrid language models in bf16 to save memory. On problems from recent math competitions, all ten reasoning models we test hit the token limit more often with bf16 than with fp32. At budgets up to 32K tokens, accurac",
-      "source": "arXiv ML",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "A Diagnostic Radius for Knowledge-Induced Causal Effect Estimation",
-      "url": "https://arxiv.org/abs/2612.29594",
-      "description": "Observational causal discovery usually identifies an equivalence class of causal graphs rather than a unique graph. In applied settings, background or expert knowledge can further constrain uncertain edge orientations, after which sound orientation rules propagate their logical c",
-      "source": "arXiv ML",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 45
-    },
-    {
-      "title": "Generative Prompting with Diffusion for Recurring-Domain Continual Adaptation",
-      "url": "https://arxiv.org/abs/2612.29596",
-      "description": "Continual Test-time Adaptation (TTA) addresses sequential out-of-distribution scenarios with unlabeled data but overlooks long-term and recurring in-distribution aspects of the real world. Therefore, we introduce Lifelong Continual Adaptation, which enables models to efficiently ",
-      "source": "arXiv ML",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "Action-coordinate world models for precise control from offline data",
-      "url": "https://arxiv.org/abs/2612.29612",
-      "description": "World models are trained to predict and then used to plan. Where the task demands precision, the two objectives come apart: a model that fits its observations can still leave the planner without a route to the target. We study tasks in which objects have to be placed precisely to",
-      "source": "arXiv ML",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "Selecting Weight Decay Parameters in a Single Pass",
-      "url": "https://arxiv.org/abs/2612.29615",
-      "description": "We propose an algorithm that selects the parameter of Tikhonov regularization, or weight decay, in a single pass of gradient descent, instead of solving the regularized problem for many values. Taking inspiration from Morozov's discrepancy principle, we fix a threshold on the sub",
-      "source": "arXiv ML",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 45
-    },
-    {
-      "title": "MOSAIC: Mode-Aware Prototypical NeuroSymbolic AI for Concept Learning",
-      "url": "https://arxiv.org/abs/2612.29621",
-      "description": "NeuroSymbolic (NeSy) predictors need disentangled concepts to generalise robustly, yet under knowledge supervision alone they are prone to reasoning shortcuts (RSs): concept mappings that satisfy the knowledge with unintended semantics. Prototypical NeSy predictors mitigate RSs w",
-      "source": "arXiv ML",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "GMAtari: An Atari Benchmark With Standardized Interface and Evaluation",
-      "url": "https://arxiv.org/abs/2612.29626",
-      "description": "The Arcade Learning Environment (ALE) is a canonical environment for reinforcement learning research, with substantial work centered on 400k- and 200M-frame regimes. However, published results are often not directly comparable due to differences in environment configuration, trai",
-      "source": "arXiv ML",
-      "category": "Research",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "Characterizing Constructive Causal Abstraction via Intervention Composition",
-      "url": "https://arxiv.org/abs/2612.29649",
-      "description": "Causal abstraction relates causal models across levels of description. Constructive abstractions are widely used and provide useful structural properties. Beckers and Halpern conjectured that strong $\\tau$-abstraction would imply constructivity under minor technical conditions. E",
-      "source": "arXiv ML",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 45
-    },
-    {
-      "title": "Physics-Guided Neural Surrogates for Tree-Canopy Electromagnetic Responses in Sub-6 GHz Wireless Ray Tracing",
-      "url": "https://arxiv.org/abs/2612.29656",
-      "description": "Accurately modeling radio propagation through vegetation is essential for wireless coverage prediction and network planning. However, conventional ray tracers often rely on simplified foliage representations that primarily account for attenuation, overlooking the directional scat",
-      "source": "arXiv ML",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 48
-    },
-    {
-      "title": "Optimum-Path Forest-Guided Initialization for Dynamic Sparse Restricted Boltzmann Machines",
-      "url": "https://arxiv.org/abs/2612.29664",
-      "description": "The performance of sparse Restricted Boltzmann Machines (RBMs) depends not only on the number of active parameters, but also on how visible--hidden connections are initialized and subsequently adapted. We introduce OPF-RigL, which constructs an initial bipartite connectivity mask",
-      "source": "arXiv ML",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 45
-    },
-    {
-      "title": "ActivationSMC: Sequential Monte Carlo for Optimizing Activation Steering",
-      "url": "https://arxiv.org/abs/2612.29686",
-      "description": "Activation steering controls pretrained language models and beyond at inference by modifying internal activations, but its effectiveness hinges on jointly deciding where and how strongly to intervene. This creates a hard optimization over a mixed discrete-continuous space with co",
-      "source": "arXiv ML",
-      "category": "AI",
-      "kind": "research paper",
-      "date": "2026-12-21T05:00:00+00:00",
-      "score": 45
     },
     {
       "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
